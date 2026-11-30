@@ -165,5 +165,218 @@
     "diskEncryptionPageRemovePinButton": "移除 PIN…",
     "diskEncryptionPageAddPinDialogSaveButton": "添加",
     "diskEncryptionPageRemovingPin": "正在移除PIN码，此过程可能需要几秒钟...",
-    "ubuntuProMagicContinueInBrowser": "在浏览器继续"
+    "ubuntuProMagicContinueInBrowser": "在浏览器继续",
+    "ubuntuProESMUniverseTitle": "",
+    "ubuntuProDisableError": "",
+    "diskEncryptionPageRepairDialogHeader": "",
+    "tpmActionErrorKindRebootRequired": "",
+    "tpmActionErrorKindActionFailed": "",
+    "diskEncryptionPageRepairDialogNotNeeded": "",
+    "tpmActionErrorKindUnsupportedPlatform": "",
+    "snapdRuleCategoryTemporarilyAllowed": "",
+    "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "",
+    "diskEncryptionPageRepairDialogRestartNow": "",
+    "tpmActionFixActionClearTpm": "",
+    "ubuntuProEnablePro": "",
+    "passphraseTypePassphraseTileTitle": "",
+    "tpmActionFixActionRebootToFwSettingsDescription": "",
+    "ubuntuProFeatureDisableError": "",
+    "tpmActionErrorKindInsufficientTpmStorage": "",
+    "snapdRuleCategoryTemporarilyDenied": "",
+    "tpmActionFixActionRebootToFwSettingsNoSuitablePcrBank": "",
+    "ubuntuProComplianceFIPSTitle": "",
+    "ubuntuProLivepatchShowTitle": "",
+    "ubuntuProNotSupportedSnapdDetails": "",
+    "diskEncryptionPageRepairDialogKeyDoesntWorkBody": "",
+    "ubuntuProPageTitle": "",
+    "tpmActionFixActionRebootToFwSettingsInvalidSecureBootMode": "",
+    "passphraseTypePageBodyAuthRequired": "",
+    "ubuntuProEnableMagicSubtitle": "",
+    "ubuntuProDisable": "",
+    "ubuntuProCancel": "",
+    "tpmActionFixActionClearTpmConfirmationLabel": "",
+    "diskEncryptionPageRepairDialogNotNow": "",
+    "tpmActionFixActionReboot": "",
+    "tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection": "",
+    "tpmActionFixActionContactOsVendor": "",
+    "tpmActionFixActionClearTpmWarningBody": "",
+    "ubuntuProEnableToken": "",
+    "diskEncryptionPageAddingPin": "",
+    "tpmActionFixActionEnableTpmViaFirmware": "",
+    "tpmActionFixActionEnableAndClearTpmViaFirmware": "",
+    "tpmActionErrorKindUnexpectedAction": "",
+    "diskEncryptionPageRepairDialogPowerOffBody": "",
+    "tpmActionErrorKindEfiVariableAccess": "",
+    "ubuntuProESMTitle": "",
+    "recoveryKeyPin": "",
+    "ubuntuProLivepatchEnableTitle": "",
+    "ubuntuProEnable": "",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "",
+    "ubuntuProESMMainTitle": "",
+    "tpmActionErrorKindSysPrepApplicationsPresent": "",
+    "ubuntuProComplianceFIPSUpdates": "",
+    "ubuntuProTokenPrompt": "",
+    "@ubuntuProTokenPrompt": {
+        "placeholders": {
+            "proLink": {
+                "type": "String"
+            }
+        }
+    },
+    "tpmActionSolutionLabel": "",
+    "@tpmActionSolutionLabel": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            },
+            "text": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProNotSupported": "",
+    "diskEncryptionPageRepairDialogRestartFailed": "",
+    "diskEncryptionPageRepairDialogKeyWarningHeader": "",
+    "diskEncryptionPageAddPassphraseDialogBodyRecovery": "",
+    "recoveryKeyPassphrase": "",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "",
+    "ubuntuProComplianceFIPSDescription": "",
+    "tpmActionFixActionRebootToFwSettingsTpmHierarchiesOwned": "",
+    "tpmActionFixActionRebootToFwSettings": "",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody": "",
+    "tpmActionFixActionRebootToFwSettingsWithDocsDescription": "",
+    "ubuntuProDisabled": "",
+    "@ubuntuProDisabled": {
+        "placeholders": {
+            "learnMoreLink": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProLearnMore": "",
+    "tpmActionErrorKindAbsolutePresent": "",
+    "tpmActionFixActionRebootTpmDeviceFailureDescription": "",
+    "ubuntuProLivepatchEnableDescription": "",
+    "ubuntuProESMDescription": "",
+    "diskEncryptionPageAddingPassphrase": "",
+    "diskEncryptionPageRepairBody": "",
+    "tpmActionErrorKindTpmDeviceLockoutLockedOut": "",
+    "diskEncryptionPageRepairDialogRepair": "",
+    "tpmActionErrorKindNoHardwareRootOfTrust": "",
+    "ubuntuProComplianceUSGTitle": "",
+    "tpmActionErrorKindNoKernelIommu": "",
+    "tpmActionIgnoreAndContinueLabel": "",
+    "ubuntuProMagicPrompt": "",
+    "diskEncryptionPageRepairDialogRestartBody": "",
+    "ubuntuProComplianceFIPSPrompt": "",
+    "recoveryKeyTPMNeedsRepair": "",
+    "diskEncryptionPageRepairHeader": "",
+    "tpmActionErrorKindRunningInVm": "",
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommuHint": "",
+    "tpmActionFixActionClearTpmViaFirmware": "",
+    "ubuntuProEnableTokenError": "",
+    "tpmActionFixActionRebootToFwSettingsTpmDeviceLockoutLockedOut": "",
+    "ubuntuProComplianceFIPSEnable": "",
+    "diskEncryptionPageRepairDialogPowerOffFailed": "",
+    "tpmActionErrorKindSystemNotEfi": "",
+    "ubuntuProESMUniverseDescription": "",
+    "@ubuntuProESMUniverseDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "diskEncryptionPageRemovingPassphrase": "",
+    "tpmActionFixActionProceedDescription": "",
+    "diskEncryptionPageRepairDialogKeyBody": "",
+    "snapdRuleCategoryAskAlways": "",
+    "tpmActionErrorKindInvalidSecureBootMode": "",
+    "ubuntuProEnableMagic": "",
+    "ubuntuProComplianceUSGDescription": "",
+    "tpmActionErrorSupportLabelSingle": "",
+    "ubuntuProNotSupportedDetails": "",
+    "diskEncryptionPageRepairDialogKeyNotUsed": "",
+    "tpmActionFixActionProceed": "",
+    "tpmActionPageTitleActionable": "",
+    "tpmActionErrorKindInternal": "",
+    "ubuntuProComplianceFIPSDisclaimer": "",
+    "tpmActionErrorKindTpmDeviceDisabled": "",
+    "ubuntuProMagicError": "",
+    "ubuntuProEnableTokenSubtitle": "",
+    "@ubuntuProEnableTokenSubtitle": {
+        "placeholders": {
+            "proLink": {
+                "type": "String"
+            }
+        }
+    },
+    "tpmActionFixActionRebootToFwSettingsInvalidSecureBootModeHint": "",
+    "diskEncryptionPageRepairDialogErrorHeader": "",
+    "tpmActionErrorSupportLabel": "",
+    "ubuntuProLoadingLabel": "",
+    "tpmActionErrorKindGenericFirmware": "",
+    "tpmActionFixActionShutdownDescription": "",
+    "tpmActionFixActionRebootToFwSettingsTpmDeviceDisabled": "",
+    "tpmActionFixActionRebootDescription": "",
+    "ubuntuProComplianceDocumentation": "",
+    "ubuntuProLivepatchTitle": "",
+    "diskEncryptionPageRepairing": "",
+    "passphraseTypePinTileTitle": "",
+    "tpmActionErrorKindPreOsSecureBootAuthByEnrolledDigests": "",
+    "ubuntuProComplianceFIPSNoUpdatesDescription": "",
+    "tpmActionErrorKindAddonDriversPresent": "",
+    "ubuntuProDisablePro": "",
+    "ubuntuProESMMainDescription": "",
+    "@ubuntuProESMMainDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "ubuntuProComplianceFIPSNoUpdates": "",
+    "tpmActionDetailsLabel": "",
+    "tpmActionErrorKindGenericTpm": "",
+    "diskEncryptionPageRepairDialogKeyWarningBody": "",
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommu": "",
+    "tpmActionErrorKindInvalidArgument": "",
+    "tpmActionFixActionCaveatRetry": "",
+    "diskEncryptionPageRepairButton": "",
+    "ubuntuProCompliance": "",
+    "tpmActionErrorKindInsufficientDmaProtection": "",
+    "tpmActionFixActionClearTpmWarningTitle": "",
+    "diskEncryptionPageRepairDialogCheckKeyBody": "",
+    "ubuntuProComplianceFIPSUpdatesDescription": "",
+    "tpmActionFixActionCaveatConfirm": "",
+    "tpmActionFixActionRebootToFwSettingsInstructions": "",
+    "diskEncryptionPageAdditionalSecurityBody": "",
+    "tpmActionErrorKindMissingArgument": "",
+    "ubuntuProNotSupportedSnapd": "",
+    "tpmActionFixActionShutdown": "",
+    "permissionRulePopupMenuSemanticLabel": "",
+    "tpmActionErrorKindTpmHierarchiesOwned": "",
+    "ubuntuProMagicDescription": "",
+    "@ubuntuProMagicDescription": {
+        "placeholders": {
+            "attachLink": {
+                "type": "String"
+            },
+            "attachCode": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProTokenLabel": "",
+    "ubuntuProComplianceDisclaimer": "",
+    "diskEncryptionPageRepairDialogPowerOffNow": "",
+    "tpmActionFixActionContactOem": "",
+    "tpmActionFixActionRebootToFwSettingsInsufficientTpmStorage": "",
+    "tpmActionErrorKindWeakSecureBootAlgorithmDetected": "",
+    "ubuntuProFeatureEnableError": "",
+    "tpmActionErrorKindShutdownRequired": "",
+    "diskEncryptionPageRepairDialogKeyHeader": "",
+    "tpmActionErrorKindHostSecurity": "",
+    "tpmActionErrorKindNoSuitableTpm2Device": "",
+    "ubuntuProDisablePrompt": ""
 }
