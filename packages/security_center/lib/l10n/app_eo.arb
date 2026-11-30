@@ -377,5 +377,6 @@
     "diskEncryptionPageRepairDialogKeyNotUsed": "Via aktuala restaŭra ŝlosilo daŭre funkcias. La nova ŝlosilo ne estis uzita, do vi povas forĵeti ĝin.",
     "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "Ajna PIN aŭ pasfrazo estos forigita",
     "diskEncryptionPageRepairDialogKeyWarningBody": "Vi eble sciigu viajn teĥnikajn administrantojn, ke vi reĉifras la diskon, se ili tenas restaŭrajn ŝlosilojn.",
-    "diskEncryptionPageRepairDialogCheckKeyBody": "Forviŝado de la sekura platforma modulo (TPM) eksvaligidos ĉiujn ĉifrajn ŝlosilojn. Antaŭ ol daŭrigado, kontrolu ĉu via restaŭra ŝlosilo funkcias, ĉar vi eble bezonos ĝin por startigi la komputilon."
+    "diskEncryptionPageRepairDialogCheckKeyBody": "Forviŝado de la sekura platforma modulo (TPM) eksvaligidos ĉiujn ĉifrajn ŝlosilojn. Antaŭ ol daŭrigado, kontrolu ĉu via restaŭra ŝlosilo funkcias, ĉar vi eble bezonos ĝin por startigi la komputilon.",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "La komputilo restartos kaj malfermos agordilon de mikroprogramoj."
 }

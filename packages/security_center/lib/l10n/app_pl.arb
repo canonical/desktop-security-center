@@ -377,5 +377,6 @@
     "tpmActionFixActionClearTpmWarningBody": "Utracisz dostęp do wszystkich danych na zaszyfrowanych dyskach, do których nie masz kluczy odzyskiwania. Spowoduje to również przerwanie działania innych funkcji zależnych od modułu TPM, takich jak uwierzytelnianie i certyfikaty.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Rozumiem ryzyko",
     "tpmActionFixActionCaveatConfirm": "Potwierdzenie tej czynności może pojawić się przy ponownym uruchomieniu.",
-    "tpmActionFixActionCaveatRetry": "Następnie należy ponownie rozpocząć naprawę."
+    "tpmActionFixActionCaveatRetry": "Następnie należy ponownie rozpocząć naprawę.",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "Komputer uruchomi się ponownie i otworzy ustawienia oprogramowania sprzętowego."
 }

@@ -763,7 +763,7 @@ class AppLocalizationsEo extends AppLocalizations {
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAutomatic =>
-      'The computer will restart and open its firmware settings.';
+      'La komputilo restartos kaj malfermos agordilon de mikroprogramoj.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>

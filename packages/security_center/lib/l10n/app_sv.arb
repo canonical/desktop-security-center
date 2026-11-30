@@ -377,5 +377,6 @@
     "tpmActionFixActionClearTpmWarningBody": "Du kommer att förlora åtkomst till all data på krypterade enheter om du saknar återställningsnycklar. Det kommer också att störa andra funktioner som beror på TPM:en, som autentisering och certifikat.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Jag förstår risken",
     "tpmActionFixActionCaveatConfirm": "Du kan bli ombedd att bekräfta åtgärden vid omstart.",
-    "tpmActionFixActionCaveatRetry": "Du kommer sedan att behöva starta reparationen på nytt."
+    "tpmActionFixActionCaveatRetry": "Du kommer sedan att behöva starta reparationen på nytt.",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "Datorn kommer att starta om och öppna inställningarna för fast programvara."
 }

@@ -1,1 +1,381 @@
-{}
+{
+    "appTitle": "Центар за безбедност",
+    "snapdRuleCategorySessionDenied": "Одбиј до одјавување",
+    "snapdRuleCategorySessionAllowed": "Дозволи до одјавување",
+    "snapdRuleCategoryForeverDenied": "Секогаш одбиј",
+    "snapPermissionReadLabel": "Читање",
+    "snapdRuleCategoryForeverAllowed": "Секогаш дозволи",
+    "snapPermissionWriteLabel": "Запишување",
+    "snapPermissionExecuteLabel": "Извршување",
+    "snapPermissionsEnableTitle": "Апликациите во песочник да бараат дозвола",
+    "snapPermissionsEnableWarning": "Ова е експериментална функција за контрола на пристапот до ресурсите на вашиот систем.",
+    "snapPermissionsEnablingLabel": "Се вклучува, ова може да трае неколку секунди...",
+    "snapPermissionsDisablingLabel": "Се исклучува, ова може да трае неколку секунди...",
+    "snapPermissionsExperimentalLabel": "Експериментално",
+    "snapPermissionsOtherDescription": "Со другите дозволи можете да управувате во Поставки › Апликации.",
+    "snapPermissionsPageTitle": "Дозволи за апликации",
+    "snapRulesCount": "{n, plural, =0{нема правила} =1{1 правило} one{{n} правило} other{{n} правила}}",
+    "@snapRulesCount": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            }
+        }
+    },
+    "snapRulesPageEmptyTileLabel": "Сè уште нема правила",
+    "snapRulesRemoveAll": "Отстрани ги сите правила",
+    "homeInterfacePageTitle": "Домашна папка",
+    "snapRulesPageDescription": "Управувајте со дозволите за {interface} на {snap}.",
+    "@snapRulesPageDescription": {
+        "placeholders": {
+            "interface": {
+                "type": "String"
+            },
+            "snap": {
+                "type": "String"
+            }
+        }
+    },
+    "interfacePageTitle": "Управување со дозволи",
+    "homeInterfacePageDescription": "Управувајте со дозволите за пристап до датотеките во вашата Домашна папка.",
+    "interfacePageLinkLearnMore": "Дознај повеќе",
+    "interfacePageLinkReportIssues": "Пријави проблеми",
+    "interfaceSnapCount": "{n, plural, =0{нема апликации} =1{1 апликација} one{{n} апликација} other {{n} апликации}}",
+    "@interfaceSnapCount": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            }
+        }
+    },
+    "diskEncryptionPageTitle": "Шифрирање на дискот",
+    "diskEncryptionPageRecoveryKey": "Клуч за обновување",
+    "diskEncryptionPageStoreYourKey": "Клучот за обновување ви овозможува повторно да пристапите до податоците ако дискот не се отклучи при подигнувањето. Чувајте го на безбедно место.",
+    "diskEncryptionPageLearnMore": "Дознај повеќе за хардверското шифрирање",
+    "diskEncryptionPageCheckKey": "Провери го клучот за обновување...",
+    "diskEncryptionPageDialogHeaderCheckKey": "Проверка на клучот за обновување",
+    "diskEncryptionPageValidKey": "Важечки клуч",
+    "diskEncryptionPageCheck": "Провери",
+    "diskEncryptionPageInvalidKey": "Неважечки клуч",
+    "diskEncryptionPageEnterKey": "Внесете го клучот за обновување",
+    "diskEncryptionPageKeyWorks": "Клучот за обновување работи",
+    "diskEncryptionPageKeyWorksBody": "Не заборавајте да го чувате на безбедно место.",
+    "diskEncryptionPageKeyDoesntWork": "Клучот за обновување не работи",
+    "diskEncryptionPageKeyDoesntWorkBody": "Проверете го клучот или заменете го со нов.",
+    "diskEncryptionPageError": "Грешка",
+    "diskEncryptionPageReplaceButton": "Замени го клучот за обновување...",
+    "diskEncryptionPageReplaceDialogHeader": "Замена на клучот за обновување",
+    "diskEncryptionPageReplaceDialogBody": "Зачувајте го новиот клуч за обновување на безбедно место. Откако ќе го замените, стариот клуч повеќе нема да може да се користи.",
+    "diskEncryptionPageReplaceDialogShowQR": "Прикажи QR-код",
+    "diskEncryptionPageReplaceDialogSave": "Зачувај во датотека",
+    "diskEncryptionPageReplaceDialogAcknowledge": "Го зачував клучот за обновување на безбедно место",
+    "diskEncryptionPageReplaceDialogReplace": "Замени",
+    "diskEncryptionPageReplaceDialogDiscard": "Отфрли",
+    "diskEncryptionPageReplaceDialogSuccessHeader": "Клучот за обновување е заменет",
+    "diskEncryptionPageReplaceDialogSuccessBody": "Не заборавајте да го чувате на безбедно место.",
+    "diskEncryptionPageReplaceDialogErrorHeader": "Замената на клучот за обновување не успеа",
+    "diskEncryptionPageReplaceDialogErrorBody": "Нешто тргна наопаку при замената на клучот за обновување, стариот клуч останува важечки.",
+    "diskEncryptionPageReplaceDialogQRBody": "Скенирајте го QR-кодот за да го копирате клучот за обновување и зачувајте го на безбедно место, на пример во менаџер на лозинки. Можете и да го фотографирате за подоцна.",
+    "diskEncryptionPageReplaceDialogQRHeader": "Ubuntu Desktop - Клуч за обновување на шифрирањето",
+    "diskEncryptionPageClipboardNotification": "Копирано во таблата со исечоци",
+    "recoveryKeyExceptionFileSystemTitle": "Датотеката со клучот за обновување не е зачувана",
+    "recoveryKeyExceptionDisallowedPathTitle": "Датотеката со клучот за обновување не може да се зачува на привремена локација",
+    "recoveryKeyExceptionUnknownTitle": "Непозната грешка",
+    "recoveryKeyExceptionFileSystemBody": "Немате дозвола за запишување во таа папка. Обидете се со друга локација или користете друг начин.",
+    "recoveryKeyExceptionDisallowedPathBody": "Обидете се со друга локација, на пример преносен диск, или користете друг начин.",
+    "recoveryKeyFilePickerTitle": "Зачувај ја датотеката со клучот за обновување",
+    "recoveryKeyFilePickerFilter": "Текстуални датотеки",
+    "diskEncryptionPageCopySemanticLabel": "Копирај",
+    "recoveryKeyTPMEnabled": "Хардверското шифрирање е вклучено",
+    "recoveryKeyPassphraseEnabled": "Тајната фраза за шифрирање е вклучена",
+    "recoveryKeyPassphraseHeader": "Промена на тајната фраза",
+    "recoveryKeyPassphraseBody": "Тајната фраза треба да ја внесувате секогаш кога ќе се вклучи компјутерот.",
+    "recoveryKeyPassphraseCurrent": "Тековна тајна фраза",
+    "recoveryKeyPassphraseButton": "Промени ја тајната фраза...",
+    "recoveryKeyPassphraseNew": "Нова тајна фраза",
+    "recoveryKeyPassphraseCurrentError": "Погрешна тајна фраза, обидете се повторно",
+    "recoveryKeyPassphraseConfirm": "Потврдете ја тајната фраза",
+    "recoveryKeyPassphraseNewError": "Мора да има најмалку 4 знака",
+    "recoveryKeyPassphraseConfirmError": "Тајните фрази не се совпаѓаат, обидете се повторно",
+    "recoveryKeyPassphraseDialogHeader": "Промена на тајната фраза",
+    "recoveryKeyPinEnabled": "PIN-от за шифрирање е вклучен",
+    "recoveryKeyPinHeader": "PIN за шифрирање",
+    "recoveryKeyPinBody": "PIN-от треба да го внесувате секогаш кога ќе се вклучи компјутерот.",
+    "recoveryKeyPinButton": "Промени го PIN-от...",
+    "recoveryKeyPinCurrent": "Тековен PIN",
+    "recoveryKeyPinNew": "Нов PIN",
+    "recoveryKeyPinConfirm": "Потврдете го PIN-от",
+    "recoveryKeyPinCurrentError": "Погрешен PIN, обидете се повторно",
+    "recoveryKeyPinConfirmError": "PIN-овите не се совпаѓаат, обидете се повторно",
+    "recoveryKeyPinDialogHeader": "Промена на PIN-от",
+    "recoveryKeyPassphraseShow": "Прикажи",
+    "recoveryKeyPassphraseHide": "Скриј",
+    "recoveryKeyPassphraseChange": "Промени",
+    "recoveryKeyPassphrasePinSuccessHeader": "PIN-от е ажуриран",
+    "recoveryKeyPassphrasePinSuccessBody": "Вашиот PIN е успешно ажуриран.",
+    "recoveryKeyPassphrasePassphraseSuccessHeader": "Тајната фраза е ажурирана",
+    "recoveryKeyPassphrasePassphraseSuccessBody": "Вашата тајна фраза е успешно ажурирана.",
+    "recoveryKeyPassphraseEntropyBelowMin": "Слаба тајна фраза, направете ја подолга или посложена",
+    "recoveryKeyPassphraseEntropyBelowOptimal": "Прифатлива тајна фраза, направете ја подолга или посложена за поголема безбедност",
+    "recoveryKeyPassphraseEntropyOptimal": "Силна тајна фраза",
+    "recoveryKeyPinEntropyBelowMin": "Слаб PIN, направете го подолг или помалку предвидлив",
+    "recoveryKeyPinEntropyBelowOptimal": "Прифатлив PIN, направете го подолг или помалку предвидлив за поголема безбедност",
+    "recoveryKeyPinEntropyOptimal": "PIN-от е доволно долг",
+    "recoveryKeySomethingWentWrongHeader": "Нешто тргна наопаку",
+    "diskEncryptionPageErrorFailedToRetrieveStatusHeader": "Поставките за шифрирање не се достапни",
+    "diskEncryptionPageErrorFailedToRetrieveStatusBody": "Не може да се добие состојбата на шифрирањето на овој компјутер.",
+    "diskEncryptionPageStoreYourKeyWithLink": "Клучот за обновување ви овозможува повторно да пристапите до податоците ако дискот не се отклучи при подигнувањето. Чувајте го на безбедно место. {learnMoreLink}",
+    "@diskEncryptionPageStoreYourKeyWithLink": {
+        "placeholders": {
+            "learnMoreLink": {
+                "type": "String"
+            }
+        }
+    },
+    "diskEncryptionPageErrorUnsupportedStateBody": "Конфигурацијата на TPM на вашиот компјутер не е во поддржана состојба.",
+    "diskEncryptionPageErrorUnsupportedSnapdHeader": "Вашата верзија на snapd не е поддржана",
+    "diskEncryptionPageErrorUnsupportedSnapdBody": "Проверете дали Центарот за безбедност и snapd се ажурирани.",
+    "diskEncryptionPageErrorUnconnectedSnapInterfaceBody": "За да го поправите ова, извршете ја оваа наредба во терминалот:",
+    "recoveryKeyExceptionFilePermissionTitle": "Клучот за обновување не може да се зачува во датотека",
+    "recoveryKeyExceptionFilePermissionBody": "Немате дозвола за запишување на таа локација.",
+    "diskEncryptionPageErrorUnconnectedSnapInterfaceHeader": "Центарот за безбедност не може да се поврзе со интерфејсот на snapd",
+    "recoveryKeyTPMExplanationBody": "Клучевите за шифрирање се чуваат во модулот Trusted Platform Module (TPM) на вашиот компјутер.",
+    "recoveryKeyTPMExplanationLearnMore": "Дознај повеќе за хардверското шифрирање",
+    "recoveryKeyEncrpytionPassphraseHeader": "Тајна фраза за шифрирање",
+    "snapPermissionAccessLabel": "Пристап",
+    "cameraRulesPageEmptyTileLabel": "Сè уште ниедна апликација не побарала пристап",
+    "snapRulesResetAllPermissions": "Ресетирај ги сите дозволи",
+    "cameraInterfacePageDescription": "Дозволете им на апликациите пристап до вашите камери.",
+    "cameraInterfacePageTitle": "Камера",
+    "diskEncryptionPageAddPinButton": "Додај PIN...",
+    "diskEncryptionPageAddPassphraseButton": "Додај тајна фраза...",
+    "diskEncryptionPageAddPassphraseDialogHeading": "Додавање тајна фраза",
+    "diskEncryptionPageAddPinDialogHeading": "Додавање PIN",
+    "diskEncryptionPageAddPinDialogBodyMain": "PIN-от ќе треба да го внесувате секогаш кога ќе се вклучи компјутерот. Овој PIN е различен од лозинката на вашиот кориснички профил.",
+    "diskEncryptionPageAddPassphraseDialogBodyMain": "Тајната фраза ќе треба да ја внесувате секогаш кога ќе се вклучи компјутерот. Оваа тајна фраза е различна од лозинката на вашиот кориснички профил.",
+    "diskEncryptionPageAddPinDialogBodyRecovery": "Ако го заборавите PIN-от, пристапот до дискот можете да го вратите со клучот за обновување.",
+    "diskEncryptionPageAddPassphraseDialogBodyRecovery": "Ако ја заборавите тајната фраза, пристапот до дискот можете да го вратите со клучот за обновување.",
+    "diskEncryptionPageAdditionalSecurityHeader": "Дополнителна безбедност",
+    "diskEncryptionPageAdditionalSecurityBody": "За дополнителна безбедност можете да поставите тајна фраза или PIN. Ќе треба да го внесувате секогаш кога ќе се вклучи компјутерот.",
+    "diskEncryptionPageAdditionalSecurityLearnMore": "Дознај повеќе",
+    "diskEncryptionPageAddPinDialogSaveButton": "Додај",
+    "diskEncryptionPageRemovePinButton": "Отстрани го PIN-от...",
+    "diskEncryptionPageRemovePassphraseButton": "Отстрани ја тајната фраза...",
+    "diskEncryptionPageRemovingPin": "Се отстранува PIN-от, ова може да трае неколку секунди...",
+    "diskEncryptionPageAddingPassphrase": "Се додава тајна фраза, ова може да трае неколку секунди...",
+    "diskEncryptionPageAddingPin": "Се додава PIN, ова може да трае неколку секунди...",
+    "microphoneInterfacePageDescription": "Дозволете им на апликациите пристап до вашиот микрофон.",
+    "microphoneInterfacePageTitle": "Микрофон",
+    "ubuntuProPageTitle": "Ubuntu Pro",
+    "ubuntuProNotSupported": "Ubuntu Pro не е достапен за оваа верзија на Ubuntu",
+    "diskEncryptionPageRemovingPassphrase": "Се отстранува тајната фраза, ова може да трае неколку секунди...",
+    "ubuntuProNotSupportedDetails": "Ubuntu Pro бара LTS-издание",
+    "ubuntuProNotSupportedSnapd": "Ubuntu Pro не е поддржан од оваа верзија на snapd",
+    "ubuntuProNotSupportedSnapdDetails": "Ажурирајте го snapd за да управувате со Ubuntu Pro",
+    "ubuntuProEnabled": "Ubuntu Pro е вклучен",
+    "ubuntuProDisabled": "Безбедност и усогласеност на ниво на претпријатие за вашиот компјутер. Секогаш бесплатно за лична употреба. {learnMoreLink}",
+    "@ubuntuProDisabled": {
+        "placeholders": {
+            "learnMoreLink": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProLearnMore": "Дознај повеќе за Ubuntu Pro",
+    "ubuntuProEnableMagicSubtitle": "Сметка можете да создадете бесплатно",
+    "ubuntuProEnablePro": "Вклучи Ubuntu Pro",
+    "ubuntuProEnableMagic": "Вклучи со сметка на Ubuntu One",
+    "ubuntuProMagicContinueInBrowser": "Продолжи во прелистувачот",
+    "ubuntuProMagicDescription": "Можете и да се најавите на {attachLink} и да го внесете кодот {attachCode}",
+    "@ubuntuProMagicDescription": {
+        "placeholders": {
+            "attachLink": {
+                "type": "String"
+            },
+            "attachCode": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProMagicError": "Ubuntu Pro не може да се вклучи, обидете се повторно",
+    "ubuntuProMagicPrompt": "Најавете се со вашата сметка на Ubuntu One или бесплатно создадете нова.",
+    "ubuntuProEnableToken": "Вклучи со токен",
+    "ubuntuProEnableTokenError": "Ubuntu Pro не може да се вклучи",
+    "ubuntuProEnableTokenSubtitle": "Од вашиот IT-администратор или од {proLink}",
+    "@ubuntuProEnableTokenSubtitle": {
+        "placeholders": {
+            "proLink": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProTokenPrompt": "Земете токен за Ubuntu Pro од вашиот администратор или од {proLink}",
+    "@ubuntuProTokenPrompt": {
+        "placeholders": {
+            "proLink": {
+                "type": "String"
+            }
+        }
+    },
+    "ubuntuProDisablePro": "Исклучи Ubuntu Pro",
+    "ubuntuProTokenLabel": "Токен",
+    "ubuntuProDisablePrompt": "Ако го исклучите Ubuntu Pro, претплатата повеќе нема да биде поврзана со овој компјутер. Дали сакате да продолжите?",
+    "ubuntuProCancel": "Откажи",
+    "ubuntuProDisable": "Исклучи",
+    "ubuntuProEnable": "Вклучи",
+    "ubuntuProFeatureDisableError": "Функцијата не може да се исклучи, обидете се повторно.",
+    "ubuntuProCompliance": "Усогласеност и зајакнување на безбедноста",
+    "ubuntuProComplianceDisclaimer": "Се препорачува само за усогласување со FedRAMP, HIPAA и други барања за усогласеност и зајакнување на безбедноста.",
+    "ubuntuProFeatureEnableError": "Функцијата не може да се вклучи, обидете се повторно.",
+    "ubuntuProComplianceUSGTitle": "Ubuntu Security Guide (USG)",
+    "ubuntuProComplianceUSGDescription": "Го автоматизира зајакнувањето на безбедноста и ревизијата со профилите CIS benchmark и DISA-STIG, а дозволува и прилагодувања според средината.",
+    "ubuntuProComplianceFIPSTitle": "FIPS 140-2",
+    "ubuntuProComplianceFIPSDescription": "Владина сертификација на САД и Канада за криптографски модули, која потврдува усогласеност со стандардот за заштита на податоци FIPS 140-2.",
+    "ubuntuProComplianceFIPSEnable": "Вклучи FIPS",
+    "ubuntuProComplianceFIPSDisclaimer": "Вклучувањето на FIPS не може да се поништи, а Livepatch ќе биде трајно исклучен.",
+    "ubuntuProComplianceFIPSUpdatesDescription": "Инсталира пакети потврдени според FIPS 140-2 и овозможува редовни безбедносни ажурирања.",
+    "ubuntuProComplianceFIPSPrompt": "Изберете ја саканата опција за FIPS",
+    "ubuntuProComplianceFIPSUpdates": "FIPS со ажурирања",
+    "ubuntuProComplianceFIPSNoUpdatesDescription": "Инсталира пакети потврдени според FIPS 140-2. Тие нема да се ажурираат до следната повторна сертификација.",
+    "ubuntuProComplianceFIPSNoUpdates": "FIPS без ажурирања",
+    "ubuntuProComplianceDocumentation": "Документација за безбедносна усогласеност",
+    "ubuntuProESMTitle": "Проширено безбедносно одржување (ESM)",
+    "ubuntuProESMDescription": "ESM обезбедува 10 години безбедносни закрпи за целата архива на Ubuntu. Добивате постојано управување со ранливостите за критичните, високите и избрани средни CVE.",
+    "ubuntuProESMMainTitle": "Пакети од Main (esm-infra)",
+    "ubuntuProESMMainDescription": "Безбедносни ажурирања за пакетите од Ubuntu Main до {year}",
+    "@ubuntuProESMMainDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "ubuntuProESMUniverseTitle": "Пакети од Universe (esm-apps)",
+    "ubuntuProESMUniverseDescription": "Дополнителни безбедносни ажурирања за пакетите од Ubuntu Universe до {year}",
+    "@ubuntuProESMUniverseDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "ubuntuProLivepatchTitle": "Livepatch за кернелот",
+    "ubuntuProLivepatchShowTitle": "Прикажи ја состојбата на Livepatch во горната лента",
+    "snapPermissionsErrorTitle": "Нешто тргна наопаку",
+    "ubuntuProLivepatchEnableTitle": "Вклучи Livepatch",
+    "ubuntuProLivepatchEnableDescription": "Безбедносните ажурирања на кернелот се применуваат додека системот работи",
+    "snapdRuleCategoryTemporarilyAllowed": "Привремено дозволи",
+    "snapdRuleCategoryTemporarilyDenied": "Привремено одбиј",
+    "snapdRuleCategoryAskAlways": "Секогаш прашувај",
+    "ubuntuProLoadingLabel": "Ова може да трае неколку секунди...",
+    "permissionRulePopupMenuSemanticLabel": "Ажурирај дозволи",
+    "ubuntuProDisableError": "Ubuntu Pro не може да се исклучи, обидете се повторно",
+    "diskEncryptionPageRepairHeader": "Шифрирањето на дискот треба да се поправи",
+    "diskEncryptionPageRepairBody": "Автоматската поправка не успеа при дешифрирањето. Поправете го дискот сега за компјутерот да се подигнува без клуч за обновување.",
+    "diskEncryptionPageRepairButton": "Започни поправка...",
+    "diskEncryptionPageRepairDialogHeader": "Поправка на шифрирањето",
+    "diskEncryptionPageRepairDialogNotNeeded": "Шифрирањето на дискот повеќе не треба да се поправа.",
+    "diskEncryptionPageRepairing": "Се поправа...",
+    "diskEncryptionPageRepairDialogErrorHeader": "Хардверското шифрирање не можеше да се поправи",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody": "Можете повторно да ги додадете по поправката.",
+    "diskEncryptionPageRepairDialogCheckKeyBody": "Чистењето на TPM ги брише сите клучеви за шифрирање. Пред да продолжите, проверете дали клучот за обновување работи, бидејќи можеби ќе ви треба за подигнување на компјутерот.",
+    "diskEncryptionPageRepairDialogKeyDoesntWorkBody": "Проверете го клучот и обидете се повторно.",
+    "diskEncryptionPageRepairDialogKeyHeader": "Нов клуч за обновување",
+    "diskEncryptionPageRepairDialogKeyBody": "Поправката го заменува клучот за обновување. Зачувајте го новиот клуч за обновување на безбедно место. Откако поправката ќе заврши, стариот клуч повеќе нема да може да се користи.",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "Сите PIN-ови и тајни фрази ќе бидат отстранети",
+    "diskEncryptionPageRepairDialogKeyWarningHeader": "Старите клучеви за обновување ќе престанат да работат",
+    "diskEncryptionPageRepairDialogKeyWarningBody": "Можеби е добро да му кажете на вашиот IT-администратор дека повторно го шифрирате дискот, во случај да чува клучеви за обновување.",
+    "diskEncryptionPageRepairDialogKeyNotUsed": "Тековниот клуч за обновување сè уште работи. Новиот клуч не беше искористен, па можете да го отфрлите.",
+    "diskEncryptionPageRepairDialogRepair": "Поправи",
+    "diskEncryptionPageRepairDialogNotNow": "Не сега",
+    "diskEncryptionPageRepairDialogRestartBody": "Рестартирајте го компјутерот за да се завршат претходните дејства. Потоа повторно започнете ја поправката.",
+    "diskEncryptionPageRepairDialogRestartNow": "Рестартирај сега",
+    "diskEncryptionPageRepairDialogRestartFailed": "Компјутерот не може да се рестартира. Рестартирајте го од системското мени.",
+    "diskEncryptionPageRepairDialogPowerOffBody": "Исклучете го компјутерот за да се завршат претходните дејства. Потоа повторно започнете ја поправката.",
+    "diskEncryptionPageRepairDialogPowerOffNow": "Исклучи сега",
+    "diskEncryptionPageRepairDialogPowerOffFailed": "Компјутерот не може да се исклучи. Исклучете го од системското мени.",
+    "recoveryKeyTPMNeedsRepair": "Хардверското шифрирање е вклучено, но треба да се поправи",
+    "recoveryKeyPassphrase": "Тајна фраза",
+    "recoveryKeyPin": "PIN",
+    "passphraseTypePassphraseTileTitle": "Барај тајна фраза при подигнување",
+    "passphraseTypePageBodyAuthRequired": "Хардверското шифрирање бара дополнителна безбедност на овој компјутер.",
+    "passphraseTypePinTileTitle": "Барај PIN при подигнување",
+    "tpmActionDetailsLabel": "Технички детали",
+    "tpmActionPageTitleActionable": "Има проблем со хардверското шифрирање",
+    "tpmActionSolutionLabel": "Решение {n}: {text}",
+    "@tpmActionSolutionLabel": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            },
+            "text": {
+                "type": "String"
+            }
+        }
+    },
+    "tpmActionErrorSupportLabel": "Пробајте ги решенијата подолу или контактирајте ја IT-поддршката.",
+    "tpmActionErrorKindInternal": "Внатрешна грешка.",
+    "tpmActionErrorSupportLabelSingle": "Пробајте го решението подолу или контактирајте ја IT-поддршката.",
+    "tpmActionErrorKindShutdownRequired": "Потребно е исклучување.",
+    "tpmActionErrorKindRebootRequired": "Потребно е рестартирање.",
+    "tpmActionErrorKindUnexpectedAction": "Неочекувано дејство.",
+    "tpmActionErrorKindMissingArgument": "Недостасува аргумент.",
+    "tpmActionErrorKindInvalidArgument": "Неважечки аргумент.",
+    "tpmActionErrorKindActionFailed": "Дејството не успеа.",
+    "tpmActionErrorKindRunningInVm": "Тековната средина е виртуелна машина.",
+    "tpmActionErrorKindSystemNotEfi": "Овој компјутер користи постар фирмвер (legacy BIOS) што не е компатибилен со овој начин на шифрирање.",
+    "tpmActionErrorKindEfiVariableAccess": "Има проблем со фирмверот на овој компјутер.",
+    "tpmActionErrorKindTpmHierarchiesOwned": "TPM на овој компјутер веќе го користи друг систем или апликација.",
+    "tpmActionErrorKindNoSuitableTpm2Device": "Овој компјутер го нема потребниот безбедносен хардвер (TPM 2.0) за овој начин на шифрирање.",
+    "tpmActionErrorKindTpmDeviceDisabled": "TPM на овој компјутер е исклучен.",
+    "tpmActionErrorKindUnsupportedPlatform": "Овој компјутер не е компатибилен со хардверско шифрирање.",
+    "tpmActionErrorKindInsufficientTpmStorage": "TPM на овој компјутер нема доволно слободен простор.",
+    "tpmActionErrorKindTpmDeviceLockoutLockedOut": "TPM на овој компјутер моментално е заклучен.",
+    "tpmActionErrorKindInsufficientDmaProtection": "На овој компјутер му недостасува потребна безбедносна функција (заштита од DMA).",
+    "tpmActionErrorKindNoKernelIommu": "На овој компјутер му недостасува потребна безбедносна функција (IOMMU).",
+    "tpmActionErrorKindHostSecurity": "Има проблем со безбедносната конфигурација на овој компјутер.",
+    "tpmActionErrorKindSysPrepApplicationsPresent": "При подигнувањето работи софтвер што може да ја спречи безбедната врска со TPM на компјутерот.",
+    "tpmActionErrorKindAbsolutePresent": "На овој компјутер е вклучен Absolute Persistence Module.",
+    "tpmActionErrorKindInvalidSecureBootMode": "Secure Boot е исклучен на овој компјутер или не е поставен во режимот deployed.",
+    "tpmActionErrorKindWeakSecureBootAlgorithmDetected": "Некои од сертификатите со кои се проверува софтверот на овој компјутер се застарени или користат слаба заштита.",
+    "tpmActionErrorKindPreOsSecureBootAuthByEnrolledDigests": "Овој компјутер користи рачно составена листа на дозволени ставки за проверка на софтверот при подигнување.",
+    "tpmActionErrorKindNoHardwareRootOfTrust": "На овој компјутер му недостасува потребна безбедносна функција (хардверски корен на доверба).",
+    "tpmActionErrorKindAddonDriversPresent": "Присутни се додатни драјвери.",
+    "tpmActionErrorKindGenericTpm": "Има проблем со TPM на овој компјутер.",
+    "tpmActionFixActionReboot": "Рестартирај",
+    "tpmActionFixActionShutdown": "Исклучи",
+    "tpmActionErrorKindGenericFirmware": "Има проблем со фирмверот на овој компјутер.",
+    "tpmActionFixActionRebootToFwSettings": "Рестартирај во поставките на фирмверот",
+    "tpmActionFixActionRebootToFwSettingsInstructions": "Рестартирајте и притискајте го копчето за поставки неколку пати при подигнувањето (најчесто F2, F10 или Delete).",
+    "tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection": "Рачно вклучете ја заштитата од DMA",
+    "tpmActionFixActionRebootToFwSettingsInvalidSecureBootMode": "Рачно вклучете го Secure Boot",
+    "tpmActionFixActionRebootToFwSettingsInsufficientTpmStorage": "Рачно исчистете го TPM",
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommu": "Рачно вклучете го IOMMU",
+    "tpmActionFixActionRebootToFwSettingsNoSuitablePcrBank": "Рачно вклучете ги PCR-банките",
+    "tpmActionFixActionRebootToFwSettingsTpmDeviceDisabled": "Рачно вклучете го TPM",
+    "tpmActionFixActionRebootToFwSettingsTpmDeviceLockoutLockedOut": "Рачно исчистете го TPM",
+    "tpmActionFixActionContactOem": "Контактирајте го производителот на компјутерот",
+    "tpmActionFixActionContactOsVendor": "Контактирајте го издавачот на оперативниот систем",
+    "tpmActionFixActionRebootToFwSettingsTpmHierarchiesOwned": "Рачно исчистете го TPM",
+    "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "Рачно исклучете го Absolute Persistence Module",
+    "tpmActionFixActionEnableAndClearTpmViaFirmware": "Вклучи го и исчисти го TPM при рестартирање",
+    "tpmActionFixActionClearTpmViaFirmware": "Исчисти го TPM при рестартирање",
+    "tpmActionFixActionClearTpm": "Исчисти го TPM",
+    "tpmActionFixActionProceed": "Игнорирај",
+    "tpmActionFixActionEnableTpmViaFirmware": "Вклучи го TPM при рестартирање",
+    "tpmActionFixActionRebootTpmDeviceFailureDescription": "Рестартирањето на компјутерот може да го реши проблемот.",
+    "tpmActionFixActionRebootDescription": "Рестартирајте го компјутерот за да се завршат претходните дејства.",
+    "tpmActionFixActionRebootToFwSettingsDescription": "Ова можете да го направите во поставките на фирмверот на компјутерот.",
+    "tpmActionFixActionRebootToFwSettingsWithDocsDescription": "Ова можеби ќе можете да го направите во поставките на фирмверот на компјутерот. Упатства побарајте во документацијата на производителот на процесорот.",
+    "tpmActionFixActionShutdownDescription": "Исклучете го компјутерот за да се завршат претходните дејства.",
+    "tpmActionFixActionRebootToFwSettingsInvalidSecureBootModeHint": "Проверете дали режимот на Secure Boot е поставен на \"deployed\".",
+    "tpmActionFixActionProceedDescription": "Ако го игнорирате проблемот, овој компјутер може да стане помалку безбеден.",
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommuHint": "Оваа функција може да се нарекува \"Virtualization Technology\", \"VT-d\" или \"AMD-Vi\".",
+    "tpmActionIgnoreAndContinueLabel": "Игнорирај и продолжи",
+    "tpmActionFixActionClearTpmWarningTitle": "Чистењето на TPM ги брише сите клучеви за шифрирање",
+    "tpmActionFixActionClearTpmWarningBody": "Ќе го изгубите пристапот до сите податоци на шифрираните дискови за кои немате клучеви за обновување. Ќе престанат да работат и другите функции што зависат од TPM, како автентикацијата и сертификатите.",
+    "tpmActionFixActionClearTpmConfirmationLabel": "Го разбирам ризикот",
+    "tpmActionFixActionCaveatConfirm": "При рестартирањето можеби ќе треба да го потврдите ова дејство.",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "Компјутерот ќе се рестартира и ќе ги отвори поставките на фирмверот.",
+    "tpmActionFixActionCaveatRetry": "Потоа ќе треба повторно да ја започнете поправката."
+}
