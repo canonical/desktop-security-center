@@ -377,6 +377,5 @@
     "tpmActionFixActionClearTpmWarningBody": "Elveszíti a hozzáférést az összes adathoz az olyan titkosított meghajtókon, amelyekhez nincsenek helyreállítási kulcsai. Ez elrontja a TPM-től függő egyéb funkciókat is, mint például a hitelesítést és a tanúsítványokat.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Megértem a kockázatot",
     "tpmActionFixActionCaveatConfirm": "Lehet, hogy a művelet megerősítését kérik az újraindításkor.",
-    "tpmActionFixActionCaveatRetry": "Ezután újra el kell indítania a javítást.",
-    "tpmActionFixActionRebootToFwSettingsAutomatic": ""
+    "tpmActionFixActionCaveatRetry": "Ezután újra el kell indítania a javítást."
 }

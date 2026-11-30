@@ -377,6 +377,5 @@
     "tpmActionFixActionClearTpmWarningBody": "Ви втратите доступ до всіх даних на зашифрованих дисках, для яких у вас немає ключів відновлення. Крім того, це призведе до порушення роботи інших функцій, що залежать від модуля TPM, таких як аутентифікація та сертифікати.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Я усвідомлюю ризик",
     "tpmActionFixActionCaveatConfirm": "Під час перезапуску вас можуть попросити підтвердити цю дію.",
-    "tpmActionFixActionCaveatRetry": "Тоді вам доведеться розпочати ремонт заново.",
-    "tpmActionFixActionRebootToFwSettingsAutomatic": ""
+    "tpmActionFixActionCaveatRetry": "Тоді вам доведеться розпочати ремонт заново."
 }
