@@ -270,5 +270,59 @@
     "snapdRuleCategoryAskAlways": "Demander toujours",
     "ubuntuProLoadingLabel": "Cela peut prendre quelques secondes ...",
     "ubuntuProDisableError": "Impossible de désactiver Ubuntu Pro, réessayez",
-    "permissionRulePopupMenuSemanticLabel": "Mettre à jour autorisations"
+    "permissionRulePopupMenuSemanticLabel": "Mettre à jour autorisations",
+    "diskEncryptionPageRepairBody": "La réparation automatique a échoué pendant le décryptage. Réparer le disque maintenant afin de démarrer l'ordinateur sans clé de récupération.",
+    "diskEncryptionPageRepairButton": "Début de la réparation...",
+    "diskEncryptionPageRepairing": "En cours de réparation...",
+    "diskEncryptionPageRepairDialogHeader": "Réparation de l'encryptage",
+    "diskEncryptionPageRepairDialogErrorHeader": "L'encryptage pris en charge par le matériel ne peut pas être réparé",
+    "diskEncryptionPageRepairDialogNotNeeded": "L'encryptage du disque n'a plus besoin d'être réparé.",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "Tout NIP (Numéro d'Identification Personnel) ou Phrase de passe seront supprimés",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody": "Vous pourrez les ajouter à nouveau après la réparation.",
+    "diskEncryptionPageRepairDialogCheckKeyBody": "Le nettoyage du TPM efface toutes les clés de chiffrement. Vérifiez que votre clé de récupération fonctionne avant de poursuivre, car vous pouvez en avoir besoin pour démarrer l'ordinateur.",
+    "diskEncryptionPageRepairDialogKeyDoesntWorkBody": "Vérifiez la clé et essayez à nouveau.",
+    "diskEncryptionPageRepairDialogKeyHeader": "Nouvelle clé de récupération",
+    "diskEncryptionPageRepairDialogKeyBody": "La réparation remplace votre clé de récupération. Sauvegardez la nouvelle clé de récupération dans un lieu sûr. Une fois la réparation terminée, il ne vous sera plus possible d'utiliser l'ancienne clé.",
+    "diskEncryptionPageRepairDialogKeyWarningHeader": "Les anciennes clés de récupération cesseront de fonctionner",
+    "diskEncryptionPageRepairDialogKeyWarningBody": "Vous devriez informer votre administrateur informatique que vous re-encryptez le disque au cas où il stocke des clés de récupération.",
+    "diskEncryptionPageRepairDialogKeyNotUsed": "Votre clé de récupération actuelle est toujours valable. La nouvelle clé n'a pas été utilisée, vous pouvez donc l'abandonner.",
+    "diskEncryptionPageRepairDialogRepair": "Réparation",
+    "diskEncryptionPageRepairDialogNotNow": "Pas maintenant",
+    "diskEncryptionPageRepairDialogRestartBody": "Redémarrez l'ordinateur pour finaliser les actions précédentes. Puis, recommencez la réparation.",
+    "diskEncryptionPageRepairDialogRestartNow": "Redémarrer maintenant",
+    "diskEncryptionPageRepairDialogRestartFailed": "Impossible de redémarrer l'ordinateur. Redémarrez-le plutôt depuis le menu système.",
+    "diskEncryptionPageRepairDialogPowerOffBody": "Éteignez l'ordinateur pour finaliser les actions précédentes. Puis, recommencez la réparation.",
+    "diskEncryptionPageRepairDialogPowerOffNow": "Éteindre l'ordinateur maintenant",
+    "diskEncryptionPageRepairDialogPowerOffFailed": "Impossible d'éteindre l'ordinateur. L'éteindre plutôt depuis le menu système.",
+    "recoveryKeyTPMNeedsRepair": "L'encryptage pris en charge par le matériel est activé mais nécessite une réparation",
+    "recoveryKeyPassphrase": "Phrase secrète",
+    "recoveryKeyPin": "NIP (Numéro d'Identification Personnel)",
+    "passphraseTypePassphraseTileTitle": "Nécessite une phrase secrète pour démarrer",
+    "passphraseTypePinTileTitle": "Nécessite un NIP (Numéro d'Identification Personnel) pour démarrer",
+    "passphraseTypePageBodyAuthRequired": "L'encryptage pris en charge par le matériel de cet ordinateur nécessite une sécurité supplémentaire.",
+    "tpmActionPageTitleActionable": "Il y a un problème avec l'encryptage pris en charge par le matériel",
+    "tpmActionDetailsLabel": "Caractéristiques techniques",
+    "tpmActionSolutionLabel": "Solution {n} : {text}",
+    "@tpmActionSolutionLabel": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            },
+            "text": {
+                "type": "String"
+            }
+        }
+    },
+    "tpmActionErrorSupportLabel": "Essayez les solutions ci-dessous ou contactez le support informatique.",
+    "tpmActionErrorSupportLabelSingle": "Essayez la solution ci-dessous ou contactez le support informatique.",
+    "tpmActionErrorKindInternal": "Erreur interne.",
+    "tpmActionErrorKindShutdownRequired": "Éteindre l'ordinateur est nécessaire.",
+    "tpmActionErrorKindRebootRequired": "Un redémarrage est nécessaire.",
+    "tpmActionErrorKindUnexpectedAction": "Action inattendue.",
+    "tpmActionErrorKindActionFailed": "L'action a échoué.",
+    "tpmActionErrorKindRunningInVm": "L'environnement actuel est une machine virtuelle.",
+    "tpmActionErrorKindSystemNotEfi": "Cet ordinateur utilise un vieux micrologiciel (« legacy BIOS ») non compatible avec cette méthode de chiffrement.",
+    "tpmActionErrorKindEfiVariableAccess": "Il y a un problème avec le micrologiciel de cet ordinateur.",
+    "tpmActionErrorKindNoSuitableTpm2Device": "Cet ordinateur n'a pas le matériel de sécurité requis (TPM 2.0) pour cette méthode de chiffrement.",
+    "tpmActionErrorKindTpmDeviceDisabled": "Le TPM de cet ordinateur est désactivé."
 }
