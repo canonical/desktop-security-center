@@ -377,5 +377,6 @@
     "tpmActionFixActionClearTpmWarningBody": "Sie werden den Zugriff auf alle Daten in verschlüsselten Laufwerken verlieren, für die Sie keine Wiederherstellungsschlüssel haben. Außerdem werden andere Funktionen, die vom TPM abhängig sind, wie Authentifizierung und Zertifikate, nicht mehr funktionieren.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Ich bin mir des Risikos bewusst",
     "tpmActionFixActionCaveatConfirm": "Möglicherweise werden Sie beim Neustart aufgefordert, diesen Aktion zu bestätigen.",
-    "tpmActionFixActionCaveatRetry": "Dann müssen Sie die Reparatur erneut starten."
+    "tpmActionFixActionCaveatRetry": "Dann müssen Sie die Reparatur erneut starten.",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": ""
 }
