@@ -779,7 +779,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAutomatic =>
-      'The computer will restart and open its firmware settings.';
+      'Komputer uruchomi się ponownie i otworzy ustawienia oprogramowania sprzętowego.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>
