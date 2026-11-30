@@ -323,7 +323,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get diskEncryptionPageAdditionalSecurityBody =>
-      'Můžete nastavit PIN kód nebo heslo pro pokročilé zabezpečení. Budete ho muset zadávat při každém zapínaní vašeho zařízení.';
+      'Můžete nastavit PIN kód nebo heslo pro pokročilé zabezpečení. Budete ho muset zadávat při každém zapínaní zařízení.';
 
   @override
   String get diskEncryptionPageAdditionalSecurityLearnMore => 'Zjistit více';
@@ -766,6 +766,10 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get tpmActionFixActionRebootToFwSettingsInstructions =>
       'Restart and press the settings key repeatedly during startup (commonly F2, F10 or Delete).';
+
+  @override
+  String get tpmActionFixActionRebootToFwSettingsAutomatic =>
+      'The computer will restart and open its firmware settings.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>

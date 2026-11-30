@@ -358,7 +358,8 @@ class AppLocalizationsEu extends AppLocalizations {
       'Pasaesaldia kentzen, honek segundo batzuk beharko ditu...';
 
   @override
-  String get diskEncryptionPageRepairHeader => 'Disk encryption needs repair';
+  String get diskEncryptionPageRepairHeader =>
+      'Diskoaren zifratzeak konpondu beharra dauka';
 
   @override
   String get diskEncryptionPageRepairBody =>
@@ -770,6 +771,10 @@ class AppLocalizationsEu extends AppLocalizations {
   @override
   String get tpmActionFixActionRebootToFwSettingsInstructions =>
       'Restart and press the settings key repeatedly during startup (commonly F2, F10 or Delete).';
+
+  @override
+  String get tpmActionFixActionRebootToFwSettingsAutomatic =>
+      'The computer will restart and open its firmware settings.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>
