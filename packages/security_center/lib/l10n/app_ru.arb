@@ -377,6 +377,5 @@
     "tpmActionFixActionClearTpmWarningBody": "Вы лишитесь доступа ко всем данным на зашифрованных дисках, для которых у Вас нет ключей восстановления. Кроме того, это приведет к сбою других функций, зависящих от модуля TPM, таких как аутентификация и сертификаты.",
     "tpmActionFixActionClearTpmConfirmationLabel": "Я осознаю риск",
     "tpmActionFixActionCaveatConfirm": "При перезапуске может быть предложено подтвердить это действие.",
-    "tpmActionFixActionCaveatRetry": "Затем вам придётся начать восстановление заново.",
-    "tpmActionFixActionRebootToFwSettingsAutomatic": ""
+    "tpmActionFixActionCaveatRetry": "Затем вам придётся начать восстановление заново."
 }
