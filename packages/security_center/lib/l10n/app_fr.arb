@@ -324,5 +324,6 @@
     "tpmActionErrorKindSystemNotEfi": "Cet ordinateur utilise un vieux micrologiciel (« legacy BIOS ») non compatible avec cette méthode de chiffrement.",
     "tpmActionErrorKindEfiVariableAccess": "Il y a un problème avec le micrologiciel de cet ordinateur.",
     "tpmActionErrorKindNoSuitableTpm2Device": "Cet ordinateur n'a pas le matériel de sécurité requis (TPM 2.0) pour cette méthode de chiffrement.",
-    "tpmActionErrorKindTpmDeviceDisabled": "Le TPM de cet ordinateur est désactivé."
+    "tpmActionErrorKindTpmDeviceDisabled": "Le TPM de cet ordinateur est désactivé.",
+    "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "Désactiver manuellement le module de persistance absolue"
 }
