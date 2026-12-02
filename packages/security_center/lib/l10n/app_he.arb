@@ -309,7 +309,7 @@
     "tpmActionFixActionRebootDescription": "יש להפעיל מחדש את המחשב כדי להשלים פעולות קודמות.",
     "tpmActionFixActionClearTpm": "ניקוי TPM",
     "tpmActionFixActionClearTpmViaFirmware": "ניקוי TPM בהפעלה",
-    "tpmActionFixActionEnableAndClearTpmViaFirmware": "הפעלה וניסוי TPM בהפעלה מחדש",
+    "tpmActionFixActionEnableAndClearTpmViaFirmware": "הפעלה וניקוי TPM בהפעלה מחדש",
     "tpmActionFixActionEnableTpmViaFirmware": "הפעלת TPM בהפעלה מחדש",
     "tpmActionFixActionRebootToFwSettingsTpmHierarchiesOwned": "ניקוי TPM ידנית",
     "tpmActionFixActionRebootToFwSettingsTpmDeviceLockoutLockedOut": "ניקוי TPM ידנית",
