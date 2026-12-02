@@ -325,5 +325,6 @@
     "tpmActionErrorKindEfiVariableAccess": "יש בעיה בקושחה של מחשב זה.",
     "passphraseTypePinTileTitle": "דרישת קוד זיהוי אישי (PIN) בהפעלה",
     "passphraseTypePassphraseTileTitle": "דרישת מילת צופן בהפעלה",
-    "diskEncryptionPageRepairDialogPowerOffFailed": "לא היה ניתן לכבות את המחשב. נא לכבות אותו מתפריט המערכת במקום."
+    "diskEncryptionPageRepairDialogPowerOffFailed": "לא היה ניתן לכבות את המחשב. נא לכבות אותו מתפריט המערכת במקום.",
+    "tpmActionErrorKindNoHardwareRootOfTrust": "במחשב זה חסרה תכונת אבטחה נדרשת (שורש אמון חומרתי)."
 }
