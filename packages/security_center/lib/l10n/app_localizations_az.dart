@@ -9,47 +9,47 @@ class AppLocalizationsAz extends AppLocalizations {
   AppLocalizationsAz([String locale = 'az']) : super(locale);
 
   @override
-  String get appTitle => 'Security Center';
+  String get appTitle => 'Təhlükəsizlik Mərkəzi';
 
   @override
-  String get snapdRuleCategorySessionAllowed => 'Allow until logout';
+  String get snapdRuleCategorySessionAllowed => 'Çıxışa qədər icazə ver';
 
   @override
-  String get snapdRuleCategorySessionDenied => 'Deny until logout';
+  String get snapdRuleCategorySessionDenied => 'Çıxışa qədər icazə vermə';
 
   @override
-  String get snapdRuleCategoryForeverAllowed => 'Allow always';
+  String get snapdRuleCategoryForeverAllowed => 'Həmişə icazə ver';
 
   @override
-  String get permissionRulePopupMenuSemanticLabel => 'Update Permissions';
+  String get permissionRulePopupMenuSemanticLabel => 'İcazələri yenilə';
 
   @override
-  String get snapdRuleCategoryForeverDenied => 'Deny always';
+  String get snapdRuleCategoryForeverDenied => 'Həmişə icazə vermə';
 
   @override
-  String get snapdRuleCategoryTemporarilyAllowed => 'Allow temporarily';
+  String get snapdRuleCategoryTemporarilyAllowed => 'Müvəqqəti icazə ver';
 
   @override
-  String get snapdRuleCategoryTemporarilyDenied => 'Deny temporarily';
+  String get snapdRuleCategoryTemporarilyDenied => 'Müvəqqəti icazə vermə';
 
   @override
-  String get snapdRuleCategoryAskAlways => 'Ask always';
+  String get snapdRuleCategoryAskAlways => 'Həmişə soruş';
 
   @override
-  String get snapPermissionReadLabel => 'Read';
+  String get snapPermissionReadLabel => 'Oxuma';
 
   @override
-  String get snapPermissionWriteLabel => 'Write';
+  String get snapPermissionWriteLabel => 'Yazma';
 
   @override
-  String get snapPermissionExecuteLabel => 'Execute';
+  String get snapPermissionExecuteLabel => 'İcra et';
 
   @override
-  String get snapPermissionAccessLabel => 'Access';
+  String get snapPermissionAccessLabel => 'Giriş';
 
   @override
   String get snapPermissionsEnableTitle =>
-      'Require sandboxed apps to ask for permissions';
+      'İzolyasiya olunmuş tətbiqlərin icazə istəməsini tələb et';
 
   @override
   String get snapPermissionsEnableWarning =>
@@ -57,24 +57,24 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get snapPermissionsEnablingLabel =>
-      'Enabling, this may take a few seconds...';
+      'Fəallaşdırılır. Bu bir neçə saniyə çəkə bilər...';
 
   @override
   String get snapPermissionsDisablingLabel =>
-      'Disabling, this may take a few seconds...';
+      'Söndürülür, bu bir neçə saniyə çəkə bilər...';
 
   @override
-  String get snapPermissionsExperimentalLabel => 'Experimental';
+  String get snapPermissionsExperimentalLabel => 'Təcrübi';
 
   @override
   String get snapPermissionsOtherDescription =>
-      'You can manage other permissions in Settings › Apps.';
+      'Digər icazələri Ayarlar › Tətbiqlər bölməsində idarə edə bilərsiniz.';
 
   @override
-  String get snapPermissionsPageTitle => 'App permissions';
+  String get snapPermissionsPageTitle => 'Tətbiq icazələri';
 
   @override
-  String get snapPermissionsErrorTitle => 'Something went wrong';
+  String get snapPermissionsErrorTitle => 'Nəsə düz getmədi';
 
   @override
   String snapRulesCount(int n) {
@@ -90,50 +90,51 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String snapRulesPageDescription(String interface, String snap) {
-    return 'Manage $interface permissions for $snap.';
+    return '$snap üçün $interface icazələrini idarə et.';
   }
 
   @override
-  String get snapRulesPageEmptyTileLabel => 'No rules yet';
+  String get snapRulesPageEmptyTileLabel => 'Hələ qayda yoxdur';
 
   @override
-  String get cameraRulesPageEmptyTileLabel => 'No apps requested access yet';
+  String get cameraRulesPageEmptyTileLabel =>
+      'Hələ heç bir tətbiq giriş sorğulamayıb';
 
   @override
-  String get snapRulesRemoveAll => 'Remove all rules';
+  String get snapRulesRemoveAll => 'Bütün qaydaları yığışdır';
 
   @override
-  String get snapRulesResetAllPermissions => 'Reset all permissions';
+  String get snapRulesResetAllPermissions => 'Bütün icazələri sıfırla';
 
   @override
-  String get homeInterfacePageTitle => 'Home folder';
+  String get homeInterfacePageTitle => 'Ev qovluğu';
 
   @override
   String get homeInterfacePageDescription =>
-      'Manage permissions to access files in your Home folder.';
+      'Ev qovluğunuzdakı fayllara çatmaq üçün icazələrinizi idarə edin.';
 
   @override
-  String get cameraInterfacePageTitle => 'Camera';
+  String get cameraInterfacePageTitle => 'Kamera';
 
   @override
   String get cameraInterfacePageDescription =>
-      'Allow apps to access your cameras.';
+      'Tətbiqlərə kameralarınıza girişə icazə verin.';
 
   @override
-  String get microphoneInterfacePageTitle => 'Microphone';
+  String get microphoneInterfacePageTitle => 'Mikrofon';
 
   @override
   String get microphoneInterfacePageDescription =>
-      'Allow apps to access your microphone.';
+      'Tətbiqlərə mikrofonunuza girişə icazə verin.';
 
   @override
-  String get interfacePageTitle => 'Manage permissions';
+  String get interfacePageTitle => 'İcazələri idarə edin';
 
   @override
-  String get interfacePageLinkLearnMore => 'Learn more';
+  String get interfacePageLinkLearnMore => 'Daha çox öyrən';
 
   @override
-  String get interfacePageLinkReportIssues => 'Report issues';
+  String get interfacePageLinkReportIssues => 'Problemləri bildir';
 
   @override
   String interfaceSnapCount(int n) {
@@ -148,10 +149,10 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
-  String get diskEncryptionPageTitle => 'Disk encryption';
+  String get diskEncryptionPageTitle => 'Disk şifrələnməsi';
 
   @override
-  String get diskEncryptionPageRecoveryKey => 'Recovery key';
+  String get diskEncryptionPageRecoveryKey => 'Bərpa açarı';
 
   @override
   String get diskEncryptionPageStoreYourKey =>
@@ -167,77 +168,77 @@ class AppLocalizationsAz extends AppLocalizations {
       'Learn more about hardware-backed encryption';
 
   @override
-  String get diskEncryptionPageCheckKey => 'Check recovery key...';
+  String get diskEncryptionPageCheckKey => 'Bərpa açarını yoxla...';
 
   @override
-  String get diskEncryptionPageDialogHeaderCheckKey => 'Check recovery key';
+  String get diskEncryptionPageDialogHeaderCheckKey => 'Bərpa açarını yoxla';
 
   @override
-  String get diskEncryptionPageCheck => 'Check';
+  String get diskEncryptionPageCheck => 'Yoxla';
 
   @override
-  String get diskEncryptionPageValidKey => 'Valid key';
+  String get diskEncryptionPageValidKey => 'Etibarlı açar';
 
   @override
-  String get diskEncryptionPageInvalidKey => 'Invalid key';
+  String get diskEncryptionPageInvalidKey => 'Etibarsız açar';
 
   @override
-  String get diskEncryptionPageEnterKey => 'Enter your recovery key';
+  String get diskEncryptionPageEnterKey => 'Bərpa açarınızı daxil edin';
 
   @override
-  String get diskEncryptionPageKeyWorks => 'Recovery key works';
+  String get diskEncryptionPageKeyWorks => 'Bərpa açarı işləyir';
 
   @override
   String get diskEncryptionPageKeyWorksBody =>
-      'Remember to keep it somewhere safe.';
+      'Onu təhlükəsiz yerdə saxlamağı unutmayın.';
 
   @override
-  String get diskEncryptionPageKeyDoesntWork => 'Recovery key does not work';
+  String get diskEncryptionPageKeyDoesntWork => 'Bərpa açarı işləmir';
 
   @override
   String get diskEncryptionPageKeyDoesntWorkBody =>
-      'Check the key or replace it with a new one.';
+      'Açarı yoxlayın və ya onu yenisi ilə əvəz edin.';
 
   @override
-  String get diskEncryptionPageError => 'Error';
+  String get diskEncryptionPageError => 'Xəta';
 
   @override
-  String get diskEncryptionPageReplaceButton => 'Replace recovery key...';
+  String get diskEncryptionPageReplaceButton => 'Bərpa açarını əvəz et...';
 
   @override
-  String get diskEncryptionPageReplaceDialogHeader => 'Replace recovery key';
+  String get diskEncryptionPageReplaceDialogHeader => 'Bərpa açarını əvəz et';
 
   @override
   String get diskEncryptionPageReplaceDialogBody =>
       'Save the new recovery key somewhere safe. Once you replace it, you will not be able to use the old key anymore.';
 
   @override
-  String get diskEncryptionPageReplaceDialogShowQR => 'Show QR code';
+  String get diskEncryptionPageReplaceDialogShowQR => 'QR kodu göstər';
 
   @override
-  String get diskEncryptionPageReplaceDialogSave => 'Save to file';
+  String get diskEncryptionPageReplaceDialogSave => 'Fayla saxla';
 
   @override
   String get diskEncryptionPageReplaceDialogAcknowledge =>
-      'I saved my recovery key somewhere safe';
+      'Bərpa açarımı təhlükəsiz bir yerdə saxladım';
 
   @override
-  String get diskEncryptionPageReplaceDialogReplace => 'Replace';
+  String get diskEncryptionPageReplaceDialogReplace => 'Əvəz et';
 
   @override
-  String get diskEncryptionPageReplaceDialogDiscard => 'Discard';
+  String get diskEncryptionPageReplaceDialogDiscard => 'Ləğv et';
 
   @override
   String get diskEncryptionPageReplaceDialogSuccessHeader =>
-      'Recovery key replaced';
+      'Bərpa açarı əvəz edildi';
 
   @override
   String get diskEncryptionPageReplaceDialogSuccessBody =>
-      'Remember to keep it somewhere safe.';
+      'Onu təhlükəsiz yerdə saxlamağı unutmayın.';
 
   @override
   String get diskEncryptionPageReplaceDialogErrorHeader =>
-      'Recovery key replacement failed';
+      'Bərpa açarının əvəz olunması uğursuz oldu';
 
   @override
   String get diskEncryptionPageReplaceDialogErrorBody =>
@@ -245,21 +246,22 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get diskEncryptionPageReplaceDialogQRHeader =>
-      'Ubuntu Desktop - Encryption recovery key';
+      'Ubuntu Masaüstü - Şifrələmə bərpa açarı';
 
   @override
   String get diskEncryptionPageReplaceDialogQRBody =>
       'Scan the QR code to copy the recovery key and save it somewhere safe, such as a password manager. You can also take a photo for later use.';
 
   @override
-  String get diskEncryptionPageClipboardNotification => 'Copied to clipboard';
+  String get diskEncryptionPageClipboardNotification =>
+      'Mübadilə buferinə köçürüldü';
 
   @override
-  String get diskEncryptionPageCopySemanticLabel => 'Copy';
+  String get diskEncryptionPageCopySemanticLabel => 'Köçür';
 
   @override
   String get diskEncryptionPageErrorFailedToRetrieveStatusHeader =>
-      'Encryption settings not available';
+      'Şifrələmə ayarları əlçatan deyil';
 
   @override
   String get diskEncryptionPageErrorFailedToRetrieveStatusBody =>
@@ -271,7 +273,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get diskEncryptionPageErrorUnsupportedSnapdHeader =>
-      'Your snapd version is not supported';
+      'Sizin snapd versiyanız dəstəklənmir';
 
   @override
   String get diskEncryptionPageErrorUnsupportedSnapdBody =>
@@ -283,19 +285,20 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get diskEncryptionPageErrorUnconnectedSnapInterfaceBody =>
-      'To fix this, run this command in the terminal:';
+      'Bunu düzəltmək üçün terminalda bu əmri icra edin:';
 
   @override
-  String get diskEncryptionPageAddPinButton => 'Add PIN...';
+  String get diskEncryptionPageAddPinButton => 'PIN əlavə et...';
 
   @override
-  String get diskEncryptionPageAddPassphraseButton => 'Add passphrase...';
+  String get diskEncryptionPageAddPassphraseButton => 'Keçid sözü əlavə et...';
 
   @override
-  String get diskEncryptionPageAddPassphraseDialogHeading => 'Add passphrase';
+  String get diskEncryptionPageAddPassphraseDialogHeading =>
+      'Keçid sözü əlavə et';
 
   @override
-  String get diskEncryptionPageAddPinDialogHeading => 'Add PIN';
+  String get diskEncryptionPageAddPinDialogHeading => 'PIN əlavə et';
 
   @override
   String get diskEncryptionPageAddPinDialogBodyMain =>
@@ -315,55 +318,57 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get diskEncryptionPageAdditionalSecurityHeader =>
-      'Additional security';
+      'Əlavə təhlükəsizlik';
 
   @override
   String get diskEncryptionPageAdditionalSecurityBody =>
       'You can set a passphrase or a PIN for additional security. You will need to enter it every time the computer starts.';
 
   @override
-  String get diskEncryptionPageAdditionalSecurityLearnMore => 'Learn more';
+  String get diskEncryptionPageAdditionalSecurityLearnMore => 'Daha çox öyrən';
 
   @override
-  String get diskEncryptionPageAddPinDialogSaveButton => 'Add';
+  String get diskEncryptionPageAddPinDialogSaveButton => 'Əlavə et';
 
   @override
-  String get diskEncryptionPageRemovePinButton => 'Remove PIN...';
+  String get diskEncryptionPageRemovePinButton => 'PIN-i yığışdır...';
 
   @override
-  String get diskEncryptionPageRemovePassphraseButton => 'Remove passphrase...';
+  String get diskEncryptionPageRemovePassphraseButton =>
+      'Keçid sözünü yığışdır...';
 
   @override
   String get diskEncryptionPageAddingPin =>
-      'Adding PIN, this may take a few seconds...';
+      'PIN əlavə edilir, bu bir neçə saniyə çəkə bilər...';
 
   @override
   String get diskEncryptionPageAddingPassphrase =>
-      'Adding passphrase, this may take a few seconds...';
+      'Keçid sözü əlavə edilir, bu bir neçə saniyə çəkə bilər...';
 
   @override
   String get diskEncryptionPageRemovingPin =>
-      'Removing PIN, this may take a few seconds...';
+      'PIN yığışdırılır. Bu bir neçə saniyə çəkə bilər...';
 
   @override
   String get diskEncryptionPageRemovingPassphrase =>
-      'Removing passphrase, this may take a few seconds...';
+      'Keçid sözü yığışdırılır. Bu bir neçə saniyə çəkə bilər...';
 
   @override
-  String get diskEncryptionPageRepairHeader => 'Disk encryption needs repair';
+  String get diskEncryptionPageRepairHeader =>
+      'Disk şifrələməsinin bərpaya ehtiyacı var';
 
   @override
   String get diskEncryptionPageRepairBody =>
       'Automatic repair failed during decryption. Repair the disk now to start the computer without a recovery key.';
 
   @override
-  String get diskEncryptionPageRepairButton => 'Start repair...';
+  String get diskEncryptionPageRepairButton => 'Bərpanı başlat...';
 
   @override
-  String get diskEncryptionPageRepairing => 'Repairing...';
+  String get diskEncryptionPageRepairing => 'Bərpa edilir...';
 
   @override
-  String get diskEncryptionPageRepairDialogHeader => 'Repair encryption';
+  String get diskEncryptionPageRepairDialogHeader => 'Şifrələməni bərpa et';
 
   @override
   String get diskEncryptionPageRepairDialogErrorHeader =>
@@ -387,10 +392,10 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get diskEncryptionPageRepairDialogKeyDoesntWorkBody =>
-      'Check the key and try again.';
+      'Açarı yoxlayıb yenidən cəhd edin.';
 
   @override
-  String get diskEncryptionPageRepairDialogKeyHeader => 'New recovery key';
+  String get diskEncryptionPageRepairDialogKeyHeader => 'Yeni bərpa açarı';
 
   @override
   String get diskEncryptionPageRepairDialogKeyBody =>
@@ -409,17 +414,17 @@ class AppLocalizationsAz extends AppLocalizations {
       'Your current recovery key still works. The new key was not used, so you can discard it.';
 
   @override
-  String get diskEncryptionPageRepairDialogRepair => 'Repair';
+  String get diskEncryptionPageRepairDialogRepair => 'Təmir et';
 
   @override
-  String get diskEncryptionPageRepairDialogNotNow => 'Not now';
+  String get diskEncryptionPageRepairDialogNotNow => 'İndi yox';
 
   @override
   String get diskEncryptionPageRepairDialogRestartBody =>
       'Restart the computer to complete previous actions. Then start the repair again.';
 
   @override
-  String get diskEncryptionPageRepairDialogRestartNow => 'Restart now';
+  String get diskEncryptionPageRepairDialogRestartNow => 'İndi yenidən başlat';
 
   @override
   String get diskEncryptionPageRepairDialogRestartFailed =>
@@ -430,7 +435,7 @@ class AppLocalizationsAz extends AppLocalizations {
       'Power off the computer to complete previous actions. Then start the repair again.';
 
   @override
-  String get diskEncryptionPageRepairDialogPowerOffNow => 'Power off now';
+  String get diskEncryptionPageRepairDialogPowerOffNow => 'İndi söndür';
 
   @override
   String get diskEncryptionPageRepairDialogPowerOffFailed =>
@@ -445,7 +450,7 @@ class AppLocalizationsAz extends AppLocalizations {
       'Recovery key file cannot be saved in a temporary location';
 
   @override
-  String get recoveryKeyExceptionUnknownTitle => 'Unknown error';
+  String get recoveryKeyExceptionUnknownTitle => 'Naməlum xəta';
 
   @override
   String get recoveryKeyExceptionFilePermissionTitle =>
@@ -467,7 +472,7 @@ class AppLocalizationsAz extends AppLocalizations {
   String get recoveryKeyFilePickerTitle => 'Save recovery key file';
 
   @override
-  String get recoveryKeyFilePickerFilter => 'Text files';
+  String get recoveryKeyFilePickerFilter => 'Mətn faylları';
 
   @override
   String get recoveryKeyTPMEnabled => 'Hardware-backed encryption is enabled';
@@ -488,90 +493,91 @@ class AppLocalizationsAz extends AppLocalizations {
   String get recoveryKeyPassphraseEnabled => 'Encryption passphrase is enabled';
 
   @override
-  String get recoveryKeyPassphraseHeader => 'Change passphrase';
+  String get recoveryKeyPassphraseHeader => 'Keçid sözünü dəyiş';
 
   @override
   String get recoveryKeyPassphraseBody =>
       'You need to enter your passphrase every time your computer starts.';
 
   @override
-  String get recoveryKeyPassphraseButton => 'Change passphrase...';
+  String get recoveryKeyPassphraseButton => 'Keçid sözünü dəyiş...';
 
   @override
-  String get recoveryKeyPassphrase => 'Passphrase';
+  String get recoveryKeyPassphrase => 'Keçid sözü';
 
   @override
-  String get recoveryKeyPassphraseCurrent => 'Current passphrase';
+  String get recoveryKeyPassphraseCurrent => 'Hazırki keçid sözü';
 
   @override
-  String get recoveryKeyPassphraseNew => 'New passphrase';
+  String get recoveryKeyPassphraseNew => 'Yeni keçid sözü';
 
   @override
-  String get recoveryKeyPassphraseConfirm => 'Confirm passphrase';
+  String get recoveryKeyPassphraseConfirm => 'Keçid sözünü təsdiqlə';
 
   @override
   String get recoveryKeyPassphraseCurrentError =>
-      'Incorrect passphrase, try again';
+      'Etibarsız keçid sözü. Yenidən cəhd edin';
 
   @override
   String get recoveryKeyPassphraseNewError =>
-      'Must be at least 4 characters long';
+      'Ən az 4 simvoldan ibarət olmalıdır';
 
   @override
   String get recoveryKeyPassphraseConfirmError =>
-      'Passphrases do not match, try again';
+      'Keçid sözləri uyğunlaşmır. Yenidən cəhd edin';
 
   @override
-  String get recoveryKeyPassphraseDialogHeader => 'Change passphrase';
+  String get recoveryKeyPassphraseDialogHeader => 'Keçid sözünü dəyiş';
 
   @override
-  String get recoveryKeyPinEnabled => 'Encryption PIN is enabled';
+  String get recoveryKeyPinEnabled => 'Şifrələmə PIN-i açıqdır';
 
   @override
-  String get recoveryKeyPinHeader => 'Encryption PIN';
+  String get recoveryKeyPinHeader => 'Şifrələmə PIN-i';
 
   @override
-  String get recoveryKeyEncrpytionPassphraseHeader => 'Encryption passphrase';
+  String get recoveryKeyEncrpytionPassphraseHeader => 'Şifrələmə keçid sözü';
 
   @override
   String get recoveryKeyPinBody =>
       'You need to enter your PIN every time your computer starts.';
 
   @override
-  String get recoveryKeyPinButton => 'Change PIN...';
+  String get recoveryKeyPinButton => 'PIN-i dəyiş...';
 
   @override
   String get recoveryKeyPin => 'PIN';
 
   @override
-  String get recoveryKeyPinCurrent => 'Current PIN';
+  String get recoveryKeyPinCurrent => 'Hazırki PIN';
 
   @override
-  String get recoveryKeyPinNew => 'New PIN';
+  String get recoveryKeyPinNew => 'Yeni PIN';
 
   @override
-  String get recoveryKeyPinConfirm => 'Confirm PIN';
+  String get recoveryKeyPinConfirm => 'PIN kodu təsdiqləyin';
 
   @override
-  String get recoveryKeyPinCurrentError => 'Incorrect PIN, try again';
+  String get recoveryKeyPinCurrentError => 'Yanlış PIN. Yenidən cəhd edin';
 
   @override
-  String get recoveryKeyPinConfirmError => 'PINs do not match, try again';
+  String get recoveryKeyPinConfirmError =>
+      'PIN-lər uyğunlaşmır. Yenidən cəhd edin';
 
   @override
-  String get recoveryKeyPinDialogHeader => 'Change PIN';
+  String get recoveryKeyPinDialogHeader => 'PIN-i dəyiş';
 
   @override
-  String get recoveryKeyPassphraseShow => 'Show';
+  String get recoveryKeyPassphraseShow => 'Göstər';
 
   @override
-  String get recoveryKeyPassphraseHide => 'Hide';
+  String get recoveryKeyPassphraseHide => 'Gizlə';
 
   @override
-  String get recoveryKeyPassphraseChange => 'Change';
+  String get recoveryKeyPassphraseChange => 'Dəyiş';
 
   @override
-  String get recoveryKeyPassphrasePinSuccessHeader => 'PIN updated';
+  String get recoveryKeyPassphrasePinSuccessHeader => 'PIN yeniləndi';
 
   @override
   String get recoveryKeyPassphrasePinSuccessBody =>
@@ -579,11 +585,11 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get recoveryKeyPassphrasePassphraseSuccessHeader =>
-      'Passphrase updated';
+      'Keçid sözü yeniləndi';
 
   @override
   String get recoveryKeyPassphrasePassphraseSuccessBody =>
-      'You passphrase was successfully updated.';
+      'Keçid sözünüz uğurla yeniləndi.';
 
   @override
   String get recoveryKeyPassphraseEntropyBelowMin =>
@@ -594,7 +600,7 @@ class AppLocalizationsAz extends AppLocalizations {
       'Fair passphrase, make it longer or more complex for better security';
 
   @override
-  String get recoveryKeyPassphraseEntropyOptimal => 'Strong passphrase';
+  String get recoveryKeyPassphraseEntropyOptimal => 'Güclü keçid sözü';
 
   @override
   String get recoveryKeyPinEntropyBelowMin =>
@@ -605,17 +611,17 @@ class AppLocalizationsAz extends AppLocalizations {
       'Fair PIN, make it longer or less predictable for better security';
 
   @override
-  String get recoveryKeyPinEntropyOptimal => 'PIN is long enough';
+  String get recoveryKeyPinEntropyOptimal => 'PIN kifayət qədər uzundur';
 
   @override
-  String get recoveryKeySomethingWentWrongHeader => 'Something went wrong';
+  String get recoveryKeySomethingWentWrongHeader => 'Nəsə düz getmədi';
 
   @override
   String get passphraseTypePassphraseTileTitle =>
-      'Require a passphrase on startup';
+      'Başlanğıcda keçid sözünü tələb et';
 
   @override
-  String get passphraseTypePinTileTitle => 'Require a PIN on startup';
+  String get passphraseTypePinTileTitle => 'Başlanğıcda PIN kod tələb et';
 
   @override
   String get passphraseTypePageBodyAuthRequired =>
@@ -626,7 +632,7 @@ class AppLocalizationsAz extends AppLocalizations {
       'There is an issue with hardware-backed encryption';
 
   @override
-  String get tpmActionDetailsLabel => 'Technical details';
+  String get tpmActionDetailsLabel => 'Texniki təfərrüatlar';
 
   @override
   String tpmActionSolutionLabel(int n, String text) {
@@ -642,29 +648,29 @@ class AppLocalizationsAz extends AppLocalizations {
       'Try the solution below or contact IT support.';
 
   @override
-  String get tpmActionErrorKindInternal => 'Internal error.';
+  String get tpmActionErrorKindInternal => 'Daxili xəta.';
 
   @override
-  String get tpmActionErrorKindShutdownRequired => 'Power off is required.';
+  String get tpmActionErrorKindShutdownRequired => 'Söndürülmə tələb olunur.';
 
   @override
-  String get tpmActionErrorKindRebootRequired => 'Restart is required.';
+  String get tpmActionErrorKindRebootRequired =>
+      'Yenidən başladılma tələb olunur.';
 
   @override
-  String get tpmActionErrorKindUnexpectedAction => 'Unexpected action.';
+  String get tpmActionErrorKindUnexpectedAction => 'Gözlənilməyən əməliyyat.';
 
   @override
-  String get tpmActionErrorKindMissingArgument => 'Missing argument.';
+  String get tpmActionErrorKindMissingArgument => 'Çatışmayan arqument.';
 
   @override
-  String get tpmActionErrorKindInvalidArgument => 'Invalid argument.';
+  String get tpmActionErrorKindInvalidArgument => 'Etibarsız arqument.';
 
   @override
-  String get tpmActionErrorKindActionFailed => 'Action failed.';
+  String get tpmActionErrorKindActionFailed => 'Əməliyyat uğursuz oldu.';
 
   @override
-  String get tpmActionErrorKindRunningInVm =>
-      'The current environment is a virtual machine.';
+  String get tpmActionErrorKindRunningInVm => 'Hazırki mühit virtual maşındır.';
 
   @override
   String get tpmActionErrorKindSystemNotEfi =>
@@ -882,25 +888,25 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get ubuntuProNotSupported =>
-      'Ubuntu Pro is not available for this Ubuntu version';
+      'Ubuntu Pro bu Ubuntu versiyasında əlçatan deyil';
 
   @override
   String get ubuntuProNotSupportedDetails =>
-      'Ubuntu Pro requires an LTS release';
+      'Ubuntu Pro, LTS buraxılışı tələb edir';
 
   @override
   String get ubuntuProNotSupportedSnapd =>
-      'Ubuntu Pro is not supported by this snapd version';
+      'Ubuntu Pro bu snapd versiyası tərəfindən dəstəklənmir';
 
   @override
   String get ubuntuProNotSupportedSnapdDetails =>
-      'Update snapd to manage Ubuntu Pro';
+      'Ubuntu Pronu idarə etmək üçün snapd-ni yeniləyin';
 
   @override
-  String get ubuntuProEnabled => 'Ubuntu Pro is enabled';
+  String get ubuntuProEnabled => 'Ubuntu Pro fəaldır';
 
   @override
-  String get ubuntuProLoadingLabel => 'This may take a few seconds...';
+  String get ubuntuProLoadingLabel => 'Bu bir neçə saniyə çəkə bilər...';
 
   @override
   String ubuntuProDisabled(String learnMoreLink) {
@@ -908,24 +914,23 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
-  String get ubuntuProLearnMore => 'Learn about Ubuntu Pro';
+  String get ubuntuProLearnMore => 'Ubuntu Pro haqqında öyrən';
 
   @override
-  String get ubuntuProEnablePro => 'Enable Ubuntu Pro';
+  String get ubuntuProEnablePro => 'Ubuntu Pronu fəallaşdır';
 
   @override
-  String get ubuntuProEnableMagic => 'Enable with Ubuntu One account';
+  String get ubuntuProEnableMagic => 'Ubuntu One hesabı ilə fəallaşdır';
 
   @override
-  String get ubuntuProEnableMagicSubtitle =>
-      'You will be able to create an account for free';
+  String get ubuntuProEnableMagicSubtitle => 'Pulsuz hesab yarada biləcəksiniz';
 
   @override
   String get ubuntuProMagicPrompt =>
-      'Log in with your Ubuntu One account, or create one for free.';
+      'Ubuntu One hesabınızla giriş edin və ya yenisini pulsuz yaradın.';
 
   @override
-  String get ubuntuProMagicContinueInBrowser => 'Continue in browser';
+  String get ubuntuProMagicContinueInBrowser => 'Səyyahda davam edin';
 
   @override
   String ubuntuProMagicDescription(String attachLink, String attachCode) {
@@ -933,13 +938,14 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
-  String get ubuntuProMagicError => 'Unable to enable Ubuntu Pro, try again';
+  String get ubuntuProMagicError =>
+      'Ubuntu Pro fəallaşdırıla bilmir. Yenidən cəhd edin';
 
   @override
-  String get ubuntuProEnableToken => 'Enable with a token';
+  String get ubuntuProEnableToken => 'Token ilə fəallaşdır';
 
   @override
-  String get ubuntuProEnableTokenError => 'Unable to enable Ubuntu Pro';
+  String get ubuntuProEnableTokenError => 'Ubuntu Pro fəallaşdırıla bilmir';
 
   @override
   String ubuntuProEnableTokenSubtitle(String proLink) {
@@ -955,31 +961,32 @@ class AppLocalizationsAz extends AppLocalizations {
   String get ubuntuProTokenLabel => 'Token';
 
   @override
-  String get ubuntuProDisablePro => 'Disable Ubuntu Pro';
+  String get ubuntuProDisablePro => 'Ubuntu Pronu söndür';
 
   @override
-  String get ubuntuProDisable => 'Disable';
+  String get ubuntuProDisable => 'Söndür';
 
   @override
   String get ubuntuProDisablePrompt =>
       'Disabling Ubuntu Pro will detach your subscription from this computer. Do you want to proceed?';
 
   @override
-  String get ubuntuProDisableError => 'Could not disable Ubuntu Pro, try again';
+  String get ubuntuProDisableError =>
+      'Ubuntu Pro söndürülə bilmədi. Yenidən cəhd edin';
 
   @override
-  String get ubuntuProEnable => 'Enable';
+  String get ubuntuProEnable => 'Fəallaşdır';
 
   @override
-  String get ubuntuProCancel => 'Cancel';
+  String get ubuntuProCancel => 'İmtina';
 
   @override
   String get ubuntuProFeatureEnableError =>
-      'Could not enable the feature, try again.';
+      'Özəllik fəallaşdırıla bilmədi. Yenidən cəhd edin.';
 
   @override
   String get ubuntuProFeatureDisableError =>
-      'Could not disable the feature, try again.';
+      'Özəllik söndürülə bilmədi. Yenidən cəhd edin.';
 
   @override
   String get ubuntuProCompliance => 'Compliance and hardening';
@@ -989,7 +996,8 @@ class AppLocalizationsAz extends AppLocalizations {
       'Only recommended to assist with FedRAMP, HIPAA and other compliance and hardening requirements.';
 
   @override
-  String get ubuntuProComplianceUSGTitle => 'Ubuntu Security Guide (USG)';
+  String get ubuntuProComplianceUSGTitle =>
+      'Ubuntu Təhlükəsizlik Bələdçisi (USG)';
 
   @override
   String get ubuntuProComplianceUSGDescription =>
@@ -1003,7 +1011,7 @@ class AppLocalizationsAz extends AppLocalizations {
       'A US and Canada government cryptographic module certification of compliance with the FIPS 140-2 data protection standard.';
 
   @override
-  String get ubuntuProComplianceFIPSEnable => 'Enable FIPS';
+  String get ubuntuProComplianceFIPSEnable => 'FIPS-i fəallaşdır';
 
   @override
   String get ubuntuProComplianceFIPSDisclaimer =>
@@ -1011,7 +1019,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get ubuntuProComplianceFIPSPrompt =>
-      'Choose your preferred FIPS option';
+      'Tərcih etdiyiniz FIPS seçiminizi seçin';
 
   @override
   String get ubuntuProComplianceFIPSUpdates => 'FIPS with updates';
@@ -1032,14 +1040,15 @@ class AppLocalizationsAz extends AppLocalizations {
       'Security compliance documentation';
 
   @override
-  String get ubuntuProESMTitle => 'Expanded Security Maintenance (ESM)';
+  String get ubuntuProESMTitle =>
+      'Genişləndirilmiş Təhlükəsizlik Xidməti (ESM)';
 
   @override
   String get ubuntuProESMDescription =>
-      'ESM provides 10 years of security patches for the entire Ubuntu Archive. Get continuous vulnerability management for critical, high and selected medium CVEs.';
+      'ESM bütün Ubuntu Arxivi üçün 10 illik təhlükəsizlik yamaqları təmin edir. Kritik, yüksək və seçilmiş orta CVE-lər üçün davamlı həssaslıq idarəetməsi əldə edin.';
 
   @override
-  String get ubuntuProESMMainTitle => 'Main packages (esm-infra)';
+  String get ubuntuProESMMainTitle => 'Əsas paketlər (esm-infra)';
 
   @override
   String ubuntuProESMMainDescription(int year) {
@@ -1047,7 +1056,7 @@ class AppLocalizationsAz extends AppLocalizations {
   }
 
   @override
-  String get ubuntuProESMUniverseTitle => 'Universe packages (esm-apps)';
+  String get ubuntuProESMUniverseTitle => 'Univers paketləri (esm-apps)';
 
   @override
   String ubuntuProESMUniverseDescription(int year) {

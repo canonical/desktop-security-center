@@ -773,7 +773,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAutomatic =>
-      'The computer will restart and open its firmware settings.';
+      'Počítač sa reštartuje a otvorí nastavenia firmvéru.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>
