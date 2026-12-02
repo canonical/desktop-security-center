@@ -320,7 +320,6 @@
     "tpmActionFixActionRebootToFwSettingsInstructions": "יש להפעיל מחדש וללחוץ על מקש ההגדרות בחזרתיות במהלך הפעלת המחשב (לרוב F2,‏ F10, או מקש Delete).",
     "tpmActionFixActionRebootToFwSettingsAutomatic": "המחשב יופעל מחדש וייפתח בהגדרות הקושחה שלו.",
     "tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection": "הפעלת הגנת DMA ידנית",
-    "tpmActionErrorKindNoHardwareRootOfTrust": "",
     "tpmActionErrorKindGenericTpm": "יש בעיה עם שבב ה־TPM של מחשב זה.",
     "tpmActionErrorKindTpmDeviceLockoutLockedOut": "שבב ה־TPM במחשב זה נעול כרגע.",
     "tpmActionErrorKindEfiVariableAccess": "יש בעיה בקושחה של מחשב זה.",
