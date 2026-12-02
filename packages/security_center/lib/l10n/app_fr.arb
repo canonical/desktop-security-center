@@ -328,7 +328,7 @@
     "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "Désactiver manuellement le module Absolute Persistence",
     "diskEncryptionPageRepairHeader": "Le chiffrement du disque doit être réparé",
     "tpmActionErrorKindSysPrepApplicationsPresent": "Un logiciel en cours d’exécution au démarrage pourrait empêcher une connexion sécurisée avec le TPM de l’ordinateur.",
-    "tpmActionErrorKindAbsolutePresent": "Le module de persistance absolue est activé sur cet ordinateur.",
+    "tpmActionErrorKindAbsolutePresent": "Le module Absolute Persistence est activé sur cet ordinateur.",
     "tpmActionErrorKindInvalidSecureBootMode": "Le démarrage sécurisé est désactivé sur cet ordinateur ou n’est pas défini en mode déployé.",
     "tpmActionErrorKindWeakSecureBootAlgorithmDetected": "Certains des certificats vérifiant le logiciel de cet ordinateur sont obsolètes ou utilisent une protection faible.",
     "tpmActionErrorKindPreOsSecureBootAuthByEnrolledDigests": "Cet ordinateur utilise une liste d’autorisations manuelle pour vérifier les logiciels au démarrage.",
