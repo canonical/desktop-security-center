@@ -325,7 +325,7 @@
     "tpmActionErrorKindEfiVariableAccess": "Il y a un problème avec le micrologiciel de cet ordinateur.",
     "tpmActionErrorKindNoSuitableTpm2Device": "Cet ordinateur n'a pas le matériel de sécurité requis (TPM 2.0) pour cette méthode de chiffrement.",
     "tpmActionErrorKindTpmDeviceDisabled": "Le TPM de cet ordinateur est désactivé.",
-    "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "Désactiver manuellement le module de persistance absolue",
+    "tpmActionFixActionRebootToFwSettingsAbsolutePresent": "Désactiver manuellement le module Absolute Persistence",
     "diskEncryptionPageRepairHeader": "Le chiffrement du disque doit être réparé",
     "tpmActionErrorKindSysPrepApplicationsPresent": "Un logiciel en cours d’exécution au démarrage pourrait empêcher une connexion sécurisée avec le TPM de l’ordinateur.",
     "tpmActionErrorKindAbsolutePresent": "Le module de persistance absolue est activé sur cet ordinateur.",
