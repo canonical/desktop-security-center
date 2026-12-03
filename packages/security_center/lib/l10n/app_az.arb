@@ -168,5 +168,8 @@
     "ubuntuProFeatureEnableError": "Özəllik fəallaşdırıla bilmədi. Yenidən cəhd edin.",
     "ubuntuProFeatureDisableError": "Özəllik söndürülə bilmədi. Yenidən cəhd edin.",
     "ubuntuProComplianceFIPSEnable": "FIPS-i fəallaşdır",
-    "ubuntuProComplianceFIPSPrompt": "Tərcih etdiyiniz FIPS seçiminizi seçin"
+    "ubuntuProComplianceFIPSPrompt": "Tərcih etdiyiniz FIPS seçiminizi seçin",
+    "tpmActionFixActionEnableTpmViaFirmware": "Yenidən başladıldıqda TPM-i aktivləşdirin",
+    "tpmActionFixActionRebootToFwSettings": "Mikroproqram ayarlarına yenidən başlat",
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommuHint": "Bu özəllik \"Virtuallaşdırma Texnologiyası\", \"VT-d\" və ya \"AMD-Vi\" kimi adlandırıla bilər."
 }
