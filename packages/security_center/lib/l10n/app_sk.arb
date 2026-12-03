@@ -377,5 +377,6 @@
     "tpmActionFixActionCaveatRetry": "Potom budete musieť opravu spustiť znova.",
     "diskEncryptionPageAdditionalSecurityBody": "Pre dodatočné zabezpečenie môžete nastaviť prístupovú frázu alebo kód PIN. Tento údaj budete musieť zadať pri každom spustení počítača.",
     "recoveryKeyPassphrase": "Prístupová fráza",
-    "recoveryKeyPin": "PIN"
+    "recoveryKeyPin": "PIN",
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "Počítač sa reštartuje a otvorí nastavenia firmvéru."
 }

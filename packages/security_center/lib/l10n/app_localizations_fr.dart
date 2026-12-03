@@ -364,91 +364,96 @@ class AppLocalizationsFr extends AppLocalizations {
       'Retire la phrase de passe, cela peut prendre quelques secondes...';
 
   @override
-  String get diskEncryptionPageRepairHeader => 'Disk encryption needs repair';
+  String get diskEncryptionPageRepairHeader =>
+      'Le chiffrement du disque doit être réparé';
 
   @override
   String get diskEncryptionPageRepairBody =>
-      'Automatic repair failed during decryption. Repair the disk now to start the computer without a recovery key.';
+      'La réparation automatique a échoué pendant le déchiffrement. Réparer le disque maintenant afin de démarrer l\'ordinateur sans une clé de récupération.';
 
   @override
-  String get diskEncryptionPageRepairButton => 'Start repair...';
+  String get diskEncryptionPageRepairButton => 'Début de la réparation …';
 
   @override
-  String get diskEncryptionPageRepairing => 'Repairing...';
+  String get diskEncryptionPageRepairing => 'Réparation …';
 
   @override
-  String get diskEncryptionPageRepairDialogHeader => 'Repair encryption';
+  String get diskEncryptionPageRepairDialogHeader =>
+      'Réparation du chiffrement';
 
   @override
   String get diskEncryptionPageRepairDialogErrorHeader =>
-      'Hardware-backed encryption could not be repaired';
+      'Le chiffrement pris en charge par le matériel n\'a pas pu être réparé';
 
   @override
   String get diskEncryptionPageRepairDialogNotNeeded =>
-      'Disk encryption no longer needs repair.';
+      'Le chiffrement du disque n\'a plus besoin d\'être réparé.';
 
   @override
   String get diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader =>
-      'Any PIN and passphrase will be removed';
+      'Tout NIP (Numéro d\'Identification Personnel) ou Phrase de passe seront supprimés';
 
   @override
   String get diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody =>
-      'You can add them again after repair.';
+      'Vous pourrez les ajouter à nouveau après la réparation.';
 
   @override
   String get diskEncryptionPageRepairDialogCheckKeyBody =>
-      'Clearing the TPM erases all encryption keys. Check that your recovery key works before continuing, since you may need it to start the computer.';
+      'Le nettoyage du TPM efface toutes les clés de chiffrement. Vérifiez que votre clé de récupération fonctionne avant de poursuivre, car vous pourriez en avoir besoin pour démarrer l\'ordinateur.';
 
   @override
   String get diskEncryptionPageRepairDialogKeyDoesntWorkBody =>
-      'Check the key and try again.';
+      'Vérifiez la clé et essayez à nouveau.';
 
   @override
-  String get diskEncryptionPageRepairDialogKeyHeader => 'New recovery key';
+  String get diskEncryptionPageRepairDialogKeyHeader =>
+      'Nouvelle clé de récupération';
 
   @override
   String get diskEncryptionPageRepairDialogKeyBody =>
-      'Repairing replaces your recovery key. Save the new recovery key somewhere safe. Once repairing completes, you will not be able to use the old key anymore.';
+      'La réparation remplace votre clé de récupération. Sauvegardez la nouvelle clé de récupération dans un lieu sûr. Une fois la réparation terminée, il ne vous sera plus possible d\'utiliser l\'ancienne clé.';
 
   @override
   String get diskEncryptionPageRepairDialogKeyWarningHeader =>
-      'Old recovery keys will stop working';
+      'Les anciennes clés de récupération cesseront de fonctionner';
 
   @override
   String get diskEncryptionPageRepairDialogKeyWarningBody =>
-      'You may want to let your IT administrator know you are re-encrypting the disk in case they are storing any recovery keys.';
+      'Vous devriez informer votre administrateur informatique que vous re-encryptez le disque au cas où il stocke des clés de récupération.';
 
   @override
   String get diskEncryptionPageRepairDialogKeyNotUsed =>
-      'Your current recovery key still works. The new key was not used, so you can discard it.';
+      'Votre clé de récupération actuelle est toujours valable. La nouvelle clé n\'a pas été utilisée, vous pouvez donc l\'abandonner.';
 
   @override
-  String get diskEncryptionPageRepairDialogRepair => 'Repair';
+  String get diskEncryptionPageRepairDialogRepair => 'Réparer';
 
   @override
-  String get diskEncryptionPageRepairDialogNotNow => 'Not now';
+  String get diskEncryptionPageRepairDialogNotNow => 'Pas maintenant';
 
   @override
   String get diskEncryptionPageRepairDialogRestartBody =>
-      'Restart the computer to complete previous actions. Then start the repair again.';
+      'Redémarrez l\'ordinateur pour finaliser les actions précédentes. Puis, recommencez la réparation.';
 
   @override
-  String get diskEncryptionPageRepairDialogRestartNow => 'Restart now';
+  String get diskEncryptionPageRepairDialogRestartNow =>
+      'Redémarrer maintenant';
 
   @override
   String get diskEncryptionPageRepairDialogRestartFailed =>
-      'Could not restart the computer. Restart it from the system menu instead.';
+      'Impossible de redémarrer l\'ordinateur. Redémarrez-le plutôt depuis le menu système.';
 
   @override
   String get diskEncryptionPageRepairDialogPowerOffBody =>
-      'Power off the computer to complete previous actions. Then start the repair again.';
+      'Éteignez l\'ordinateur pour finaliser les actions précédentes. Puis, recommencez la réparation.';
 
   @override
-  String get diskEncryptionPageRepairDialogPowerOffNow => 'Power off now';
+  String get diskEncryptionPageRepairDialogPowerOffNow =>
+      'Éteindre l\'ordinateur maintenant';
 
   @override
   String get diskEncryptionPageRepairDialogPowerOffFailed =>
-      'Could not power off the computer. Power it off from the system menu instead.';
+      'Impossible d\'éteindre l\'ordinateur. L\'éteindre plutôt depuis le menu système.';
 
   @override
   String get recoveryKeyExceptionFileSystemTitle =>
@@ -488,7 +493,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get recoveryKeyTPMNeedsRepair =>
-      'Hardware-backed encryption is enabled but needs repair';
+      'L\'encryptage pris en charge par le matériel est activé mais nécessite une réparation';
 
   @override
   String get recoveryKeyTPMExplanationBody =>
@@ -513,7 +518,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recoveryKeyPassphraseButton => 'Changer phrase de passe...';
 
   @override
-  String get recoveryKeyPassphrase => 'Passphrase';
+  String get recoveryKeyPassphrase => 'Phrase secrète';
 
   @override
   String get recoveryKeyPassphraseCurrent => 'Phrase de passe actuelle';
@@ -557,7 +562,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recoveryKeyPinButton => 'Changer PIN...';
 
   @override
-  String get recoveryKeyPin => 'PIN';
+  String get recoveryKeyPin => 'NIP (Numéro d\'Identification Personnel)';
 
   @override
   String get recoveryKeyPinCurrent => 'PIN actuel';
@@ -630,87 +635,90 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get passphraseTypePassphraseTileTitle =>
-      'Require a passphrase on startup';
+      'Nécessite une phrase secrète pour démarrer';
 
   @override
-  String get passphraseTypePinTileTitle => 'Require a PIN on startup';
+  String get passphraseTypePinTileTitle =>
+      'Nécessite un NIP (Numéro d\'Identification Personnel) pour démarrer';
 
   @override
   String get passphraseTypePageBodyAuthRequired =>
-      'Hardware-backed encryption requires additional security in this computer.';
+      'L\'encryptage pris en charge par le matériel de cet ordinateur nécessite une sécurité supplémentaire.';
 
   @override
   String get tpmActionPageTitleActionable =>
-      'There is an issue with hardware-backed encryption';
+      'Il y a un problème avec l\'encryptage pris en charge par le matériel';
 
   @override
-  String get tpmActionDetailsLabel => 'Technical details';
+  String get tpmActionDetailsLabel => 'Détails techniques';
 
   @override
   String tpmActionSolutionLabel(int n, String text) {
-    return 'Solution $n: $text';
+    return 'Solution $n : $text';
   }
 
   @override
   String get tpmActionErrorSupportLabel =>
-      'Try the solutions below or contact IT support.';
+      'Essayez les solutions ci-dessous ou contactez le support informatique.';
 
   @override
   String get tpmActionErrorSupportLabelSingle =>
-      'Try the solution below or contact IT support.';
+      'Essayez la solution ci-dessous ou contactez le support informatique.';
 
   @override
-  String get tpmActionErrorKindInternal => 'Internal error.';
+  String get tpmActionErrorKindInternal => 'Erreur interne.';
 
   @override
-  String get tpmActionErrorKindShutdownRequired => 'Power off is required.';
+  String get tpmActionErrorKindShutdownRequired =>
+      'La mise hors tension est requise.';
 
   @override
-  String get tpmActionErrorKindRebootRequired => 'Restart is required.';
+  String get tpmActionErrorKindRebootRequired =>
+      'Un redémarrage est nécessaire.';
 
   @override
-  String get tpmActionErrorKindUnexpectedAction => 'Unexpected action.';
+  String get tpmActionErrorKindUnexpectedAction => 'Action inattendue.';
 
   @override
-  String get tpmActionErrorKindMissingArgument => 'Missing argument.';
+  String get tpmActionErrorKindMissingArgument => 'Argument manquant.';
 
   @override
-  String get tpmActionErrorKindInvalidArgument => 'Invalid argument.';
+  String get tpmActionErrorKindInvalidArgument => 'Argument invalide.';
 
   @override
-  String get tpmActionErrorKindActionFailed => 'Action failed.';
+  String get tpmActionErrorKindActionFailed => 'L\'action a échoué.';
 
   @override
   String get tpmActionErrorKindRunningInVm =>
-      'The current environment is a virtual machine.';
+      'L\'environnement actuel est une machine virtuelle.';
 
   @override
   String get tpmActionErrorKindSystemNotEfi =>
-      'This computer is using older firmware (legacy BIOS) that is not compatible with this encryption method.';
+      'Cet ordinateur utilise un vieux micrologiciel (« legacy BIOS ») non compatible avec cette méthode de chiffrement.';
 
   @override
   String get tpmActionErrorKindEfiVariableAccess =>
-      'There is an issue with this computer\'s firmware.';
+      'Il y a un problème avec le micrologiciel de cet ordinateur.';
 
   @override
   String get tpmActionErrorKindNoSuitableTpm2Device =>
-      'This computer does not have the required security hardware (TPM 2.0) for this encryption method.';
+      'Cet ordinateur n\'a pas le matériel de sécurité requis (TPM 2.0) pour cette méthode de chiffrement.';
 
   @override
   String get tpmActionErrorKindTpmDeviceDisabled =>
-      'This computer\'s TPM is disabled.';
+      'Le TPM de cet ordinateur est désactivé.';
 
   @override
   String get tpmActionErrorKindTpmHierarchiesOwned =>
-      'This computer\'s TPM is already in use by another system or application.';
+      'Le TPM de cet ordinateur est déjà utilisé par un autre système ou application.';
 
   @override
   String get tpmActionErrorKindTpmDeviceLockoutLockedOut =>
-      'This computer\'s TPM is currently locked.';
+      'Le TPM de cet ordinateur est actuellement verrouillé.';
 
   @override
   String get tpmActionErrorKindInsufficientTpmStorage =>
-      'This computer\'s TPM does not have enough storage available.';
+      'Le TPM de cet ordinateur ne dispose pas d’un espace de stockage suffisant.';
 
   @override
   String get tpmActionErrorKindUnsupportedPlatform =>
@@ -718,105 +726,105 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tpmActionErrorKindInsufficientDmaProtection =>
-      'This computer is missing a required security feature (DMA protection).';
+      'Il manque à cet ordinateur une fonctionnalité de sécurité requise (protection DMA).';
 
   @override
   String get tpmActionErrorKindNoKernelIommu =>
-      'This computer is missing a required security feature (IOMMU).';
+      'Il manque à cet ordinateur une fonctionnalité de sécurité requise (IOMMU).';
 
   @override
   String get tpmActionErrorKindHostSecurity =>
-      'There is an issue with this computer\'s security configuration.';
+      'Il y a un problème avec la configuration de sécurité de cet ordinateur.';
 
   @override
   String get tpmActionErrorKindSysPrepApplicationsPresent =>
-      'There is software running at startup that might prevent a secure connection with the computer\'s TPM.';
+      'Un logiciel en cours d’exécution au démarrage pourrait empêcher une connexion sécurisée avec le TPM de l’ordinateur.';
 
   @override
   String get tpmActionErrorKindAbsolutePresent =>
-      'Absolute Persistence Module is enabled in this computer.';
+      'Le module Absolute Persistence est activé sur cet ordinateur.';
 
   @override
   String get tpmActionErrorKindInvalidSecureBootMode =>
-      'Secure boot is disabled in this computer or is not set in deployed mode.';
+      'Le démarrage sécurisé est désactivé sur cet ordinateur ou n’est pas défini en mode déployé.';
 
   @override
   String get tpmActionErrorKindWeakSecureBootAlgorithmDetected =>
-      'Some of the certificates verifying software in this computer are outdated or use weak protection.';
+      'Certains des certificats vérifiant le logiciel de cet ordinateur sont obsolètes ou utilisent une protection faible.';
 
   @override
   String get tpmActionErrorKindPreOsSecureBootAuthByEnrolledDigests =>
-      'This computer is using a manual allowlist to verify software at startup.';
+      'Cet ordinateur utilise une liste d’autorisations manuelle pour vérifier les logiciels au démarrage.';
 
   @override
   String get tpmActionErrorKindAddonDriversPresent =>
-      'Add-on drivers are present.';
+      'Des pilotes complémentaires sont présents.';
 
   @override
   String get tpmActionErrorKindNoHardwareRootOfTrust =>
-      'This computer is missing a required security feature (hardware root of trust).';
+      'Il manque une fonctionnalité de sécurité requise à cet ordinateur (racine matérielle de confiance).';
 
   @override
   String get tpmActionErrorKindGenericTpm =>
-      'There is an issue with this computer\'s TPM.';
+      'Il y a un problème avec le TPM de cet ordinateur.';
 
   @override
   String get tpmActionErrorKindGenericFirmware =>
-      'There is an issue with this computer\'s firmware.';
+      'Il y a un problème avec le micrologiciel de cet ordinateur.';
 
   @override
-  String get tpmActionFixActionReboot => 'Restart';
+  String get tpmActionFixActionReboot => 'Redémarrer';
 
   @override
-  String get tpmActionFixActionShutdown => 'Power off';
+  String get tpmActionFixActionShutdown => 'Éteindre';
 
   @override
   String get tpmActionFixActionRebootToFwSettings =>
-      'Restart to firmware settings';
+      'Redémarrer vers les paramètres du micrologiciel';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInstructions =>
-      'Restart and press the settings key repeatedly during startup (commonly F2, F10 or Delete).';
+      'Redémarrez et au démarrage appuyez plusieurs fois sur la touche paramètres (généralement F2, F10 ou Supprimer).';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAutomatic =>
-      'The computer will restart and open its firmware settings.';
+      'L’ordinateur va redémarrer et ouvrir ses paramètres de micrologiciel.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>
-      'Enable DMA protection manually';
+      'Activer manuellement la protection DMA';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientTpmStorage =>
-      'Clear TPM manually';
+      'Effacer manuellement le TPM';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInvalidSecureBootMode =>
-      'Enable secure boot manually';
+      'Activer manuellement le démarrage sécurisé';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsNoKernelIommu =>
-      'Enable IOMMU manually';
+      'Activer IOMMU manuellement';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsNoSuitablePcrBank =>
-      'Enable PCR banks manually';
+      'Activer manuellement les banques PCR';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmDeviceDisabled =>
-      'Enable TPM manually';
+      'Activer le TPM manuellement';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmDeviceLockoutLockedOut =>
-      'Clear TPM manually';
+      'Effacer le TPM manuellement';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmHierarchiesOwned =>
-      'Clear TPM manually';
+      'Effacer le TPM manuellement';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAbsolutePresent =>
-      'Disable Absolute Persistence Module manually';
+      'Désactiver manuellement le module Absolute Persistence';
 
   @override
   String get tpmActionFixActionContactOem => 'Contact OEM';
@@ -825,75 +833,77 @@ class AppLocalizationsFr extends AppLocalizations {
   String get tpmActionFixActionContactOsVendor => 'Contact OS vendor';
 
   @override
-  String get tpmActionFixActionEnableTpmViaFirmware => 'Enable TPM on restart';
+  String get tpmActionFixActionEnableTpmViaFirmware =>
+      'Activer le TPM au redémarrage';
 
   @override
   String get tpmActionFixActionEnableAndClearTpmViaFirmware =>
-      'Enable and clear TPM on restart';
+      'Activer et effacer le TPM au redémarrage';
 
   @override
-  String get tpmActionFixActionClearTpmViaFirmware => 'Clear TPM on restart';
+  String get tpmActionFixActionClearTpmViaFirmware =>
+      'Effacer le TPM au redémarrage';
 
   @override
-  String get tpmActionFixActionClearTpm => 'Clear TPM';
+  String get tpmActionFixActionClearTpm => 'Effacer TPM';
 
   @override
-  String get tpmActionFixActionProceed => 'Ignore';
+  String get tpmActionFixActionProceed => 'Ignorer';
 
   @override
   String get tpmActionFixActionRebootDescription =>
-      'Restart the computer to complete previous actions.';
+      'Redémarrer l’ordinateur pour exécuter les actions précédentes.';
 
   @override
   String get tpmActionFixActionRebootTpmDeviceFailureDescription =>
-      'Restarting the computer may fix the issue.';
+      'Redémarrer l’ordinateur peut résoudre le problème.';
 
   @override
   String get tpmActionFixActionShutdownDescription =>
-      'Power off the computer to complete previous actions.';
+      'Éteindre l’ordinateur pour exécuter les actions précédentes.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsDescription =>
-      'You can do this in your computer\'s firmware settings.';
+      'Vous pouvez le faire dans les paramètres du micrologiciel de votre ordinateur.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsWithDocsDescription =>
-      'You might be able to do this in your computer\'s firmware settings. Check the documentation of the CPU vendor for guidance.';
+      'Vous pourriez peut-être le faire dans les paramètres du micrologiciel de votre ordinateur. Consultez la documentation du fournisseur du processeur pour obtenir des conseils.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInvalidSecureBootModeHint =>
-      'Check secure boot mode is set to \"deployed\".';
+      'Vérifiez que le mode de démarrage sécurisé est défini sur « deployé ».';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsNoKernelIommuHint =>
-      'This feature might be referred to as \"Virtualization Technology\", \"VT-d\" or \"AMD-Vi\".';
+      'Cette fonctionnalité peut être appelée « technologie de virtualisation », « VT-d » ou « AMD-Vi ».';
 
   @override
   String get tpmActionFixActionProceedDescription =>
-      'Ignoring the issue might make this computer less secure.';
+      'Ignorer le problème risque de rendre cet ordinateur moins sécurisé.';
 
   @override
-  String get tpmActionIgnoreAndContinueLabel => 'Ignore and continue';
+  String get tpmActionIgnoreAndContinueLabel => 'Ignorer et continuer';
 
   @override
   String get tpmActionFixActionClearTpmWarningTitle =>
-      'Clearing the TPM erases all encryption keys';
+      'Effacer le TPM efface toutes les clés de chiffrement';
 
   @override
   String get tpmActionFixActionClearTpmWarningBody =>
-      'You will lose access to all data in encrypted drives for which you do not have recovery keys. It will also break other features that depend on the TPM, such as authentication and certificates.';
+      'Vous perdrez l’accès à toutes les données dans les lecteurs chiffrés pour lesquels vous ne disposez pas de clés de récupération. Cela va également casser d’autres fonctionnalités qui dépendent du TPM, telles que l’authentification et les certificats.';
 
   @override
   String get tpmActionFixActionClearTpmConfirmationLabel =>
-      'I understand the risk';
+      'Je comprends le risque';
 
   @override
   String get tpmActionFixActionCaveatConfirm =>
-      'You might be asked to confirm this action on restart.';
+      'Il se peut que l’on vous demande de confirmer cette action au redémarrage.';
 
   @override
   String get tpmActionFixActionCaveatRetry =>
-      'Then you will need to start the repair again.';
+      'Ensuite, vous devrez recommencer la réparation.';
 
   @override
   String get ubuntuProPageTitle => 'Ubuntu Pro';

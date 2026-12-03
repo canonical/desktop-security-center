@@ -383,10 +383,10 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get diskEncryptionPageRepairDialogKeyDoesntWorkBody =>
-      'Check the key and try again.';
+      'נא לבדוק את המפתח ולנסות שוב.';
 
   @override
-  String get diskEncryptionPageRepairDialogKeyHeader => 'New recovery key';
+  String get diskEncryptionPageRepairDialogKeyHeader => 'מפתח שחזור חדש';
 
   @override
   String get diskEncryptionPageRepairDialogKeyBody =>
@@ -405,17 +405,17 @@ class AppLocalizationsHe extends AppLocalizations {
       'Your current recovery key still works. The new key was not used, so you can discard it.';
 
   @override
-  String get diskEncryptionPageRepairDialogRepair => 'Repair';
+  String get diskEncryptionPageRepairDialogRepair => 'תיקון';
 
   @override
-  String get diskEncryptionPageRepairDialogNotNow => 'Not now';
+  String get diskEncryptionPageRepairDialogNotNow => 'לא עכשיו';
 
   @override
   String get diskEncryptionPageRepairDialogRestartBody =>
       'Restart the computer to complete previous actions. Then start the repair again.';
 
   @override
-  String get diskEncryptionPageRepairDialogRestartNow => 'Restart now';
+  String get diskEncryptionPageRepairDialogRestartNow => 'הפעלה מחדש כעת';
 
   @override
   String get diskEncryptionPageRepairDialogRestartFailed =>
@@ -426,11 +426,11 @@ class AppLocalizationsHe extends AppLocalizations {
       'Power off the computer to complete previous actions. Then start the repair again.';
 
   @override
-  String get diskEncryptionPageRepairDialogPowerOffNow => 'Power off now';
+  String get diskEncryptionPageRepairDialogPowerOffNow => 'כיבוי כעת';
 
   @override
   String get diskEncryptionPageRepairDialogPowerOffFailed =>
-      'Could not power off the computer. Power it off from the system menu instead.';
+      'לא היה ניתן לכבות את המחשב. נא לכבות אותו מתפריט המערכת במקום.';
 
   @override
   String get recoveryKeyExceptionFileSystemTitle => 'קובץ מפתח השחזור לא נשמר';
@@ -493,7 +493,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get recoveryKeyPassphraseButton => 'החלפת מילת צופן…';
 
   @override
-  String get recoveryKeyPassphrase => 'Passphrase';
+  String get recoveryKeyPassphrase => 'מילת צופן';
 
   @override
   String get recoveryKeyPassphraseCurrent => 'מילת צופן נוכחית';
@@ -536,7 +536,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get recoveryKeyPinButton => 'החלפת קוד אישי…';
 
   @override
-  String get recoveryKeyPin => 'PIN';
+  String get recoveryKeyPin => 'קוד זיהוי אישי (PIN)';
 
   @override
   String get recoveryKeyPinCurrent => 'קוד אישי נוכחי';
@@ -607,11 +607,10 @@ class AppLocalizationsHe extends AppLocalizations {
   String get recoveryKeySomethingWentWrongHeader => 'משהו השתבש';
 
   @override
-  String get passphraseTypePassphraseTileTitle =>
-      'Require a passphrase on startup';
+  String get passphraseTypePassphraseTileTitle => 'דרישת מילת צופן בהפעלה';
 
   @override
-  String get passphraseTypePinTileTitle => 'Require a PIN on startup';
+  String get passphraseTypePinTileTitle => 'דרישת קוד זיהוי אישי (PIN) בהפעלה';
 
   @override
   String get passphraseTypePageBodyAuthRequired =>
@@ -622,11 +621,11 @@ class AppLocalizationsHe extends AppLocalizations {
       'There is an issue with hardware-backed encryption';
 
   @override
-  String get tpmActionDetailsLabel => 'Technical details';
+  String get tpmActionDetailsLabel => 'פרטים טכניים';
 
   @override
   String tpmActionSolutionLabel(int n, String text) {
-    return 'Solution $n: $text';
+    return 'פתרון $n:‏ $text';
   }
 
   @override
@@ -638,16 +637,16 @@ class AppLocalizationsHe extends AppLocalizations {
       'Try the solution below or contact IT support.';
 
   @override
-  String get tpmActionErrorKindInternal => 'Internal error.';
+  String get tpmActionErrorKindInternal => 'שגיאה פנימית.';
 
   @override
-  String get tpmActionErrorKindShutdownRequired => 'Power off is required.';
+  String get tpmActionErrorKindShutdownRequired => 'נדרש כיבוי.';
 
   @override
-  String get tpmActionErrorKindRebootRequired => 'Restart is required.';
+  String get tpmActionErrorKindRebootRequired => 'נדרשת הפעלה מחדש.';
 
   @override
-  String get tpmActionErrorKindUnexpectedAction => 'Unexpected action.';
+  String get tpmActionErrorKindUnexpectedAction => 'פעולה לא צפויה.';
 
   @override
   String get tpmActionErrorKindMissingArgument => 'Missing argument.';
@@ -656,7 +655,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get tpmActionErrorKindInvalidArgument => 'Invalid argument.';
 
   @override
-  String get tpmActionErrorKindActionFailed => 'Action failed.';
+  String get tpmActionErrorKindActionFailed => 'הפעולה נכשלה.';
 
   @override
   String get tpmActionErrorKindRunningInVm =>
@@ -668,27 +667,26 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get tpmActionErrorKindEfiVariableAccess =>
-      'There is an issue with this computer\'s firmware.';
+      'יש בעיה בקושחה של מחשב זה.';
 
   @override
   String get tpmActionErrorKindNoSuitableTpm2Device =>
-      'This computer does not have the required security hardware (TPM 2.0) for this encryption method.';
+      'במחשב זה לא נמצאת חומרת האבטחה הנדרשת (TPM 2.0) לשיטת הצפנה זו.';
 
   @override
-  String get tpmActionErrorKindTpmDeviceDisabled =>
-      'This computer\'s TPM is disabled.';
+  String get tpmActionErrorKindTpmDeviceDisabled => 'שבב ה־TPM מושבת במחשב זה.';
 
   @override
   String get tpmActionErrorKindTpmHierarchiesOwned =>
-      'This computer\'s TPM is already in use by another system or application.';
+      'שבב ה־TPM במחשב זה כבר תפוס בידי מערכת אחרת או יישום אחר.';
 
   @override
   String get tpmActionErrorKindTpmDeviceLockoutLockedOut =>
-      'This computer\'s TPM is currently locked.';
+      'שבב ה־TPM במחשב זה נעול כרגע.';
 
   @override
   String get tpmActionErrorKindInsufficientTpmStorage =>
-      'This computer\'s TPM does not have enough storage available.';
+      'לשבב ה־TPM במחשב זה אין מספיק שטח אחסון זמין.';
 
   @override
   String get tpmActionErrorKindUnsupportedPlatform =>
@@ -735,46 +733,45 @@ class AppLocalizationsHe extends AppLocalizations {
       'This computer is missing a required security feature (hardware root of trust).';
 
   @override
-  String get tpmActionErrorKindGenericTpm =>
-      'There is an issue with this computer\'s TPM.';
+  String get tpmActionErrorKindGenericTpm => 'יש בעיה עם שבב ה־TPM של מחשב זה.';
 
   @override
   String get tpmActionErrorKindGenericFirmware =>
       'There is an issue with this computer\'s firmware.';
 
   @override
-  String get tpmActionFixActionReboot => 'Restart';
+  String get tpmActionFixActionReboot => 'הפעלה מחדש';
 
   @override
-  String get tpmActionFixActionShutdown => 'Power off';
+  String get tpmActionFixActionShutdown => 'כיבוי';
 
   @override
   String get tpmActionFixActionRebootToFwSettings =>
-      'Restart to firmware settings';
+      'הפעלה מחדש להגדרות הקושחה';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInstructions =>
-      'Restart and press the settings key repeatedly during startup (commonly F2, F10 or Delete).';
+      'יש להפעיל מחדש וללחוץ על מקש ההגדרות בחזרתיות במהלך הפעלת המחשב (לרוב F2,‏ F10, או מקש Delete).';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAutomatic =>
-      'The computer will restart and open its firmware settings.';
+      'המחשב יופעל מחדש וייפתח בהגדרות הקושחה שלו.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientDmaProtection =>
-      'Enable DMA protection manually';
+      'הפעלת הגנת DMA ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInsufficientTpmStorage =>
-      'Clear TPM manually';
+      'ניקוי TPM ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsInvalidSecureBootMode =>
-      'Enable secure boot manually';
+      'הפעלת אתחול מאובטח ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsNoKernelIommu =>
-      'Enable IOMMU manually';
+      'הפעלת IOMMU ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsNoSuitablePcrBank =>
@@ -782,15 +779,15 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmDeviceDisabled =>
-      'Enable TPM manually';
+      'הפעלת TPM ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmDeviceLockoutLockedOut =>
-      'Clear TPM manually';
+      'ניקוי TPM ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsTpmHierarchiesOwned =>
-      'Clear TPM manually';
+      'ניקוי TPM ידנית';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsAbsolutePresent =>
@@ -803,36 +800,36 @@ class AppLocalizationsHe extends AppLocalizations {
   String get tpmActionFixActionContactOsVendor => 'Contact OS vendor';
 
   @override
-  String get tpmActionFixActionEnableTpmViaFirmware => 'Enable TPM on restart';
+  String get tpmActionFixActionEnableTpmViaFirmware => 'הפעלת TPM בהפעלה מחדש';
 
   @override
   String get tpmActionFixActionEnableAndClearTpmViaFirmware =>
-      'Enable and clear TPM on restart';
+      'הפעלה וניקוי TPM בהפעלה מחדש';
 
   @override
-  String get tpmActionFixActionClearTpmViaFirmware => 'Clear TPM on restart';
+  String get tpmActionFixActionClearTpmViaFirmware => 'ניקוי TPM בהפעלה';
 
   @override
-  String get tpmActionFixActionClearTpm => 'Clear TPM';
+  String get tpmActionFixActionClearTpm => 'ניקוי TPM';
 
   @override
-  String get tpmActionFixActionProceed => 'Ignore';
+  String get tpmActionFixActionProceed => 'התעלמות';
 
   @override
   String get tpmActionFixActionRebootDescription =>
-      'Restart the computer to complete previous actions.';
+      'יש להפעיל מחדש את המחשב כדי להשלים פעולות קודמות.';
 
   @override
   String get tpmActionFixActionRebootTpmDeviceFailureDescription =>
-      'Restarting the computer may fix the issue.';
+      'הפעלת המחשב מחדש עשויה לתקן את הבעיה.';
 
   @override
   String get tpmActionFixActionShutdownDescription =>
-      'Power off the computer to complete previous actions.';
+      'יש לכבות את המחשב כדי להשלים פעולות קודמות.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsDescription =>
-      'You can do this in your computer\'s firmware settings.';
+      'אפשר לעשות זאת בהגדרות הקושחה של המחשב.';
 
   @override
   String get tpmActionFixActionRebootToFwSettingsWithDocsDescription =>
@@ -851,7 +848,7 @@ class AppLocalizationsHe extends AppLocalizations {
       'Ignoring the issue might make this computer less secure.';
 
   @override
-  String get tpmActionIgnoreAndContinueLabel => 'Ignore and continue';
+  String get tpmActionIgnoreAndContinueLabel => 'התעלמות והמשך';
 
   @override
   String get tpmActionFixActionClearTpmWarningTitle =>
@@ -862,8 +859,7 @@ class AppLocalizationsHe extends AppLocalizations {
       'You will lose access to all data in encrypted drives for which you do not have recovery keys. It will also break other features that depend on the TPM, such as authentication and certificates.';
 
   @override
-  String get tpmActionFixActionClearTpmConfirmationLabel =>
-      'I understand the risk';
+  String get tpmActionFixActionClearTpmConfirmationLabel => 'הסיכון מקובל עליי';
 
   @override
   String get tpmActionFixActionCaveatConfirm =>
@@ -871,7 +867,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get tpmActionFixActionCaveatRetry =>
-      'Then you will need to start the repair again.';
+      'ואז יהיה צריך להתחיל את התיקון מהתחלה.';
 
   @override
   String get ubuntuProPageTitle => 'Ubuntu Pro';
@@ -986,7 +982,7 @@ class AppLocalizationsHe extends AppLocalizations {
       'מומלץ רק לעזרה עם FedRAMP,‏ HIPAA ודרישות תקינת אבטחה והקשחה.';
 
   @override
-  String get ubuntuProComplianceUSGTitle => 'Ubuntu Security Guide (USG)';
+  String get ubuntuProComplianceUSGTitle => 'מדריך האבטחה של אובונטו (USG)';
 
   @override
   String get ubuntuProComplianceUSGDescription =>
@@ -1028,7 +1024,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get ubuntuProComplianceDocumentation => 'תיעוד עמידה בתקני אבטחה';
 
   @override
-  String get ubuntuProESMTitle => 'Expanded Security Maintenance (ESM)';
+  String get ubuntuProESMTitle => 'תחזוקת אבטחה מורחבת (ESM)';
 
   @override
   String get ubuntuProESMDescription =>
