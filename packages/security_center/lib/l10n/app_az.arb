@@ -171,5 +171,6 @@
     "ubuntuProComplianceFIPSPrompt": "Tərcih etdiyiniz FIPS seçiminizi seçin",
     "tpmActionFixActionEnableTpmViaFirmware": "Yenidən başladıldıqda TPM-i aktivləşdirin",
     "tpmActionFixActionRebootToFwSettings": "Mikroproqram ayarlarına yenidən başlat",
-    "tpmActionFixActionRebootToFwSettingsNoKernelIommuHint": "Bu özəllik \"Virtuallaşdırma Texnologiyası\", \"VT-d\" və ya \"AMD-Vi\" kimi adlandırıla bilər."
+    "tpmActionFixActionRebootToFwSettingsNoKernelIommuHint": "Bu özəllik \"Virtuallaşdırma Texnologiyası\", \"VT-d\" və ya \"AMD-Vi\" kimi adlandırıla bilər.",
+    "snapPermissionsEnableWarning": "Bu, sisteminizin resurslarına girişi idarə etmək üçün eksperimental funksiyadır."
 }
