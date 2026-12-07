@@ -156,7 +156,7 @@
     "diskEncryptionPageAddPassphraseDialogBodyRecovery": "Kui unustad oma salafraasi, siis taastevõtme abil saad taastada ligipääsu oma andmekandjale.",
     "diskEncryptionPageAddPinDialogBodyMain": "Andmekandja dekrüptimiseks pead oma arvuti käivitamisel alati sisestama oma PIN-koodi. See PIN-kood on erinev sinu kasutaja salasõnast.",
     "diskEncryptionPageAddPassphraseDialogBodyMain": "Andmekandja dekrüptimiseks pead oma arvuti käivitamisel alati sisestama oma salafraasi. See salafraas on erinev sinu kasutaja salasõnast.",
-    "diskEncryptionPageAdditionalSecurityBody": "Täiendava turvalisuse huvides võis lisada salafraasi või PIN-koodi. Andmekandja dekrüptimiseks pead oma arvuti käivitamisel selle alati sisestama.",
+    "diskEncryptionPageAdditionalSecurityBody": "Täiendava turvalisuse huvides võis lisada salafraasi või PIN-koodi. Andmekandja dekrüptimiseks pead arvuti käivitamisel selle alati sisestama.",
     "diskEncryptionPageAdditionalSecurityHeader": "Täiendav turvalisus",
     "diskEncryptionPageAdditionalSecurityLearnMore": "Lisateave",
     "diskEncryptionPageAddPinDialogSaveButton": "Lisa",
@@ -270,5 +270,6 @@
     "snapdRuleCategoryTemporarilyDenied": "Keela ajutiselt",
     "snapdRuleCategoryAskAlways": "Küsi alati",
     "ubuntuProLoadingLabel": "Selleks võib kuluda paar sekundit...",
-    "ubuntuProDisableError": "Ubuntu Pro väljalülitamine ei õnnestunud, palun proovi uuesti"
+    "ubuntuProDisableError": "Ubuntu Pro väljalülitamine ei õnnestunud, palun proovi uuesti",
+    "diskEncryptionPageRepairDialogRestartNow": "Taaskäivita kohe"
 }
