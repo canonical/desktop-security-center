@@ -292,8 +292,8 @@
     "diskEncryptionPageRepairDialogRestartNow": "Redémarrer maintenant",
     "diskEncryptionPageRepairDialogRestartFailed": "Impossible de redémarrer l'ordinateur. Redémarrez-le plutôt depuis le menu système.",
     "diskEncryptionPageRepairDialogPowerOffBody": "Éteignez l'ordinateur pour finaliser les actions précédentes. Puis, recommencez la réparation.",
-    "diskEncryptionPageRepairDialogPowerOffNow": "Éteindre l'ordinateur maintenant",
-    "diskEncryptionPageRepairDialogPowerOffFailed": "Impossible d'éteindre l'ordinateur. L'éteindre plutôt depuis le menu système.",
+    "diskEncryptionPageRepairDialogPowerOffNow": "Éteindre maintenant",
+    "diskEncryptionPageRepairDialogPowerOffFailed": "Impossible d’éteindre l’ordinateur. À la place, éteignez-le à partir du menu système.",
     "recoveryKeyTPMNeedsRepair": "L'encryptage pris en charge par le matériel est activé mais nécessite une réparation",
     "recoveryKeyPassphrase": "Phrase secrète",
     "recoveryKeyPin": "NIP (Numéro d'Identification Personnel)",
@@ -313,8 +313,8 @@
             }
         }
     },
-    "tpmActionErrorSupportLabel": "Essayez les solutions ci-dessous ou contactez le support informatique.",
-    "tpmActionErrorSupportLabelSingle": "Essayez la solution ci-dessous ou contactez le support informatique.",
+    "tpmActionErrorSupportLabel": "Essayez les solutions ci-dessous ou contactez l'assistance informatique.",
+    "tpmActionErrorSupportLabelSingle": "Essayez la solution ci-dessous ou contactez l'assistance informatique.",
     "tpmActionErrorKindInternal": "Erreur interne.",
     "tpmActionErrorKindShutdownRequired": "La mise hors tension est requise.",
     "tpmActionErrorKindRebootRequired": "Redémarrage requis.",
