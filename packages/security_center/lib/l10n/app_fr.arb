@@ -295,7 +295,7 @@
     "diskEncryptionPageRepairDialogPowerOffNow": "Éteindre maintenant",
     "diskEncryptionPageRepairDialogPowerOffFailed": "Impossible d’éteindre l’ordinateur. À la place, éteignez-le à partir du menu système.",
     "recoveryKeyTPMNeedsRepair": "L'encryptage pris en charge par le matériel est activé mais nécessite une réparation",
-    "recoveryKeyPassphrase": "Phrase secrète",
+    "recoveryKeyPassphrase": "Phrase de passe",
     "recoveryKeyPin": "NIP (Numéro d'Identification Personnel)",
     "passphraseTypePassphraseTileTitle": "Exiger une phrase de passe au démarrage",
     "passphraseTypePinTileTitle": "Nécessite un NIP (Numéro d'Identification Personnel) pour démarrer",
