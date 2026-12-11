@@ -280,7 +280,7 @@
     "ubuntuProEnableMagic": "使用 Ubuntu One 帐户启用",
     "ubuntuProEnableMagicSubtitle": "您可以免费创建账户",
     "ubuntuProMagicPrompt": "请使用 Ubuntu One 帐户登录，或免费创建账户。",
-    "ubuntuProMagicDescription": "您也可以通过 {attachLink} 登录，或者输入验证码 {attachCode}",
+    "ubuntuProMagicDescription": "您也可以通过 {attachLink} 登录并输入代码 {attachCode}",
     "@ubuntuProMagicDescription": {
         "placeholders": {
             "attachLink": {
