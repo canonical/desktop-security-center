@@ -156,6 +156,17 @@ and build a release version with
 melos build
 ```
 
+### Localization
+
+The localization Dart files in `packages/security_center/lib/l10n` are generated
+from the ARB files and are not tracked in git. Generate them with
+
+```sh
+melos gen-l10n
+```
+
+This also runs automatically as part of `melos bootstrap` / `flutter pub get`.
+
 ### About the testsuite
 
 The project includes a comprehensive test suite. All the tests must pass before
