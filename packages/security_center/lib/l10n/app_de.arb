@@ -337,7 +337,7 @@
     "tpmActionErrorKindHostSecurity": "Es gibt ein Problem mit der Sicherheitskonfiguration dieses Computers.",
     "tpmActionErrorKindSysPrepApplicationsPresent": "Beim Systemstart wird Software ausgeführt, die möglicherweise eine sichere Verbindung mit dem TPM des Computers verhindert.",
     "tpmActionErrorKindAbsolutePresent": "Das Absolute Persistence-Modul ist auf diesem Computer aktiviert.",
-    "tpmActionErrorKindInvalidSecureBootMode": "Secure Boot ist auf diesem Computer deaktiviert oder im Bereitstellungsmodus nicht festgelegt.",
+    "tpmActionErrorKindInvalidSecureBootMode": "Secure Boot ist auf diesem Computer deaktiviert oder nicht auf den Bereitstellungsmodus eingestellt.",
     "tpmActionErrorKindWeakSecureBootAlgorithmDetected": "Einige der Zertifikate, die die Software auf diesem Computer verifizieren, sind veraltet oder weisen einen schwachen Schutz auf.",
     "tpmActionErrorKindPreOsSecureBootAuthByEnrolledDigests": "Dieser Computer verwendet eine manuelle Zulassungsliste, um Software beim Systemstart zu verifizieren.",
     "tpmActionErrorKindAddonDriversPresent": "Es sind Zusatztreiber vorhanden.",
