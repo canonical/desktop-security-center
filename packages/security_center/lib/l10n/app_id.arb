@@ -264,5 +264,52 @@
     "ubuntuProLivepatchTitle": "Kernel Livepatch",
     "ubuntuProLivepatchEnableTitle": "Aktifkan Livepatch",
     "ubuntuProLivepatchEnableDescription": "Terapkan pembaruan keamanan kernel saat sistem berjalan",
-    "ubuntuProLivepatchShowTitle": "Tampilkan status Livepatch di bilah atas"
+    "ubuntuProLivepatchShowTitle": "Tampilkan status Livepatch di bilah atas",
+    "permissionRulePopupMenuSemanticLabel": "Perbarui Izin",
+    "snapdRuleCategoryTemporarilyAllowed": "Izinkan untuk sementara",
+    "snapdRuleCategoryTemporarilyDenied": "Tolak untuk sementara",
+    "snapdRuleCategoryAskAlways": "Selalu tanya",
+    "diskEncryptionPageRepairButton": "Memulai perbaikan...",
+    "diskEncryptionPageRepairing": "Memperbaiki...",
+    "diskEncryptionPageRepairDialogHeader": "Memperbaiki enkripsi",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "Semua PIN dan frasa sandi akan dihapus",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody": "Anda dapat menambahkannya kembali setelah perbaikan.",
+    "diskEncryptionPageRepairDialogCheckKeyBody": "Membersihkan TPM menghapus semua kunci enkripsi. Periksa kunci pemulihan Anda dapat digunakan sebelum melanjutkan, karena Anda mungkin membutuhkannya untuk memulai komputer.",
+    "diskEncryptionPageRepairDialogKeyDoesntWorkBody": "Periksa kunci dan coba lagi.",
+    "diskEncryptionPageRepairDialogKeyHeader": "Kunci pemulihan baru",
+    "diskEncryptionPageRepairDialogKeyBody": "Perbaikan mengganti kunci pemulihan Anda. Simpan kunci pemulihan baru di tempat yang aman. Setelah perbaikan selesai, Anda tidak akan dapat menggunakan kembali kunci yang lama.",
+    "diskEncryptionPageRepairDialogRepair": "Memperbaiki",
+    "diskEncryptionPageRepairDialogNotNow": "Tidak sekarang",
+    "diskEncryptionPageRepairDialogRestartBody": "Mulai ulang komputer untuk menyelesaikan tindakan sebelumnya. Kemudian mulai perbaikan kembali.",
+    "diskEncryptionPageRepairDialogRestartNow": "Mulai ulang sekarang",
+    "diskEncryptionPageRepairDialogRestartFailed": "Tidak dapat memulai ulang komputer. Coba mulai ulang dari menu sistem.",
+    "diskEncryptionPageRepairDialogPowerOffBody": "Matikan komputer untuk menyelesaikan tindakan sebelumnya. Kemudian mulai perbaikan kembali.",
+    "diskEncryptionPageRepairDialogPowerOffNow": "Matikan sekarang",
+    "diskEncryptionPageRepairDialogPowerOffFailed": "Tidak dapat mematikan komputer. Coba matikan dari menu sistem.",
+    "recoveryKeyPassphrase": "Frasa sandi",
+    "recoveryKeyPin": "PIN",
+    "passphraseTypePassphraseTileTitle": "Membutuhkan frasa sandi saat memulai",
+    "passphraseTypePinTileTitle": "Membutuhkan PIN saat memulai",
+    "tpmActionDetailsLabel": "Rincian teknis",
+    "tpmActionSolutionLabel": "Solusi {n}: {text}",
+    "@tpmActionSolutionLabel": {
+        "placeholders": {
+            "n": {
+                "type": "int"
+            },
+            "text": {
+                "type": "String"
+            }
+        }
+    },
+    "tpmActionErrorSupportLabel": "Coba solusi di bawah ini atau hubungi dukungan TI.",
+    "tpmActionErrorSupportLabelSingle": "Coba solusi di bawah ini atau hubungi dukungan TI.",
+    "tpmActionErrorKindInternal": "Galat internal.",
+    "tpmActionErrorKindUnexpectedAction": "Tindakan tidak terduga.",
+    "tpmActionErrorKindInvalidArgument": "Argumen tidak valid.",
+    "tpmActionErrorKindActionFailed": "Tindakan gagal.",
+    "tpmActionErrorKindNoSuitableTpm2Device": "Komputer ini tidak memiliki perangkat keras keamanan yang dibutuhkan (TPM 2.0) untuk metode enkripsi ini.",
+    "tpmActionErrorKindTpmHierarchiesOwned": "TPM komputer ini sudah digunakan oleh sistem atau aplikasi lain.",
+    "tpmActionErrorKindTpmDeviceLockoutLockedOut": "TPM komputer ini saat ini terkunci.",
+    "tpmActionErrorKindInsufficientTpmStorage": "TPM komputer ini tidak memiliki penyimpanan tersedia yang cukup."
 }

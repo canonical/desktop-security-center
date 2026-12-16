@@ -375,5 +375,6 @@
     "tpmActionErrorKindInsufficientTpmStorage": "Le TPM de cet ordinateur ne dispose pas d’un espace de stockage suffisant.",
     "tpmActionErrorKindInsufficientDmaProtection": "Il manque à cet ordinateur une fonctionnalité de sécurité requise (protection DMA).",
     "tpmActionErrorKindNoKernelIommu": "Il manque à cet ordinateur une fonctionnalité de sécurité requise (IOMMU).",
-    "tpmActionErrorKindHostSecurity": "Il y a un problème avec la configuration de sécurité de cet ordinateur."
+    "tpmActionErrorKindHostSecurity": "Il y a un problème avec la configuration de sécurité de cet ordinateur.",
+    "tpmActionFixActionContactOsVendor": "Contacter le fournisseur du système d’exploitation"
 }
