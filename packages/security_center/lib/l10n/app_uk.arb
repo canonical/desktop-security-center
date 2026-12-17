@@ -378,5 +378,5 @@
     "tpmActionFixActionClearTpmConfirmationLabel": "Я усвідомлюю ризик",
     "tpmActionFixActionCaveatConfirm": "Під час перезапуску вас можуть попросити підтвердити цю дію.",
     "tpmActionFixActionCaveatRetry": "Тоді вам доведеться розпочати ремонт заново.",
-    "tpmActionFixActionRebootToFwSettingsAutomatic": "Комп'ютер перезавантажиться і відкриє меню налаштувань прошивки."
+    "tpmActionFixActionRebootToFwSettingsAutomatic": "Комп'ютер перезапуститься і відкриє меню налаштувань прошивки."
 }
