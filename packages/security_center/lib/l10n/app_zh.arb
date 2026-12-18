@@ -33,7 +33,7 @@
             }
         }
     },
-    "snapPermissionsEnableTitle": "要求应用程序申请系统权限",
+    "snapPermissionsEnableTitle": "要求沙盒化应用程序申请权限",
     "snapPermissionsExperimentalLabel": "实验性",
     "snapPermissionsDisablingLabel": "正在禁用，此操作可能需要一些时间...",
     "snapRulesCount": "{n, plural, =0{0 则规则} =1{1 则规则} other{{n} 则规则}}",
@@ -134,7 +134,7 @@
     "recoveryKeyPinEnabled": "加密PIN已启用",
     "recoveryKeyPassphraseNewError": "必须至少4个字符长",
     "recoveryKeyPassphraseConfirmError": "密码不匹配，请重试",
-    "recoveryKeyPassphraseBody": "您需要在开机的时候输入您的密码以解锁磁盘。您可以修改密码但是不能禁用它。",
+    "recoveryKeyPassphraseBody": "您需要每次在开机的时候输入您的密码短语。",
     "recoveryKeyTPMEnabled": "硬件返回加密已启用",
     "recoveryKeyTPMExplanationBody": "加密密钥已经储存到您的电脑的信任平台模块（TPM）。",
     "recoveryKeyTPMExplanationLearnMore": "了解更多关于硬件返回加密",
@@ -178,7 +178,7 @@
     "diskEncryptionPageRepairDialogPowerOffNow": "立刻关机",
     "diskEncryptionPageRepairDialogPowerOffFailed": "未能关闭计算机。请改从系统菜单关机。",
     "recoveryKeyTPMNeedsRepair": "硬件支持的加密已启用，但需要修复",
-    "recoveryKeyPassphrase": "密码",
+    "recoveryKeyPassphrase": "密码短语",
     "recoveryKeyPin": "PIN",
     "passphraseTypePassphraseTileTitle": "需要开机时输入密码",
     "passphraseTypePinTileTitle": "需要开机时输入 PIN",
@@ -335,5 +335,48 @@
     "ubuntuProComplianceDocumentation": "安全合规性文件",
     "ubuntuProESMTitle": "扩展安全维护（ESM）",
     "ubuntuProESMDescription": "ESM 为整个 Ubuntu 软件库提供长达十年的安全补丁。针对严重、高危和部分中危 CVE 提供持续漏洞管理。",
-    "ubuntuProESMMainTitle": "Main 软件包 (esm-infra)"
+    "ubuntuProESMMainTitle": "Main 软件包 (esm-infra)",
+    "snapdRuleCategoryAskAlways": "总是询问",
+    "permissionRulePopupMenuSemanticLabel": "更新权限",
+    "snapdRuleCategoryTemporarilyAllowed": "暂时允许",
+    "snapdRuleCategoryTemporarilyDenied": "暂时拒绝",
+    "diskEncryptionPageAddPassphraseDialogBodyRecovery": "如果你忘记了密码短语，可以通过恢复密钥重新访问磁盘。",
+    "diskEncryptionPageAdditionalSecurityBody": "您可以设置密码短语或密码以增强安全性。每次计算机启动时，您需要输入该密码。",
+    "diskEncryptionPageAddingPin": "添加PIN码，这可能需要几秒钟......",
+    "diskEncryptionPageAddingPassphrase": "添加密码短语，这可能需要几秒钟......",
+    "diskEncryptionPageRemovingPassphrase": "移除密码短语，可能需要几秒钟......",
+    "diskEncryptionPageRepairHeader": "磁盘加密需要修复",
+    "diskEncryptionPageRepairBody": "解密过程中自动修复失败。现在修复磁盘即可在没有恢复密钥的情况下启动计算机。",
+    "diskEncryptionPageRepairButton": "开始修复……",
+    "diskEncryptionPageRepairing": "修复中……",
+    "diskEncryptionPageRepairDialogHeader": "修复加密",
+    "diskEncryptionPageRepairDialogErrorHeader": "硬件支持加密无法修复",
+    "diskEncryptionPageRepairDialogNotNeeded": "磁盘加密不再需要修复。",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedHeader": "任何PIN码和密码短语都会被移除",
+    "diskEncryptionPageRepairDialogPinOrPassphraseRemovedBody": "修复后你可以重新添加它们。",
+    "diskEncryptionPageRepairDialogCheckKeyBody": "清除 TPM 会清除所有加密密钥。在继续之前，请确认您的恢复密钥是否有效，因为您可能需要它来启动计算机。",
+    "diskEncryptionPageRepairDialogKeyDoesntWorkBody": "检查密钥并再试一次。",
+    "diskEncryptionPageRepairDialogKeyHeader": "新的恢复密钥",
+    "diskEncryptionPageRepairDialogKeyBody": "修复会替换你的恢复密钥。把新的恢复密钥保存在安全的地方。修复完成后，您将无法再使用旧密钥。",
+    "ubuntuProESMMainDescription": "Ubuntu Main 软件包的安全更新持续至 {year} 年",
+    "@ubuntuProESMMainDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "ubuntuProESMUniverseTitle": "Universe 软件包（esm-apps）",
+    "ubuntuProESMUniverseDescription": "Ubuntu Universe 软件包的额外安全更新持续至 {year} 年",
+    "@ubuntuProESMUniverseDescription": {
+        "placeholders": {
+            "year": {
+                "type": "int"
+            }
+        }
+    },
+    "ubuntuProLivepatchEnableTitle": "启用 Livepatch",
+    "ubuntuProLivepatchEnableDescription": "在系统运行期间应用内核安全更新",
+    "ubuntuProLivepatchShowTitle": "在顶部栏显示 Livepatch 状态",
+    "ubuntuProLivepatchTitle": "内核 Livepatch"
 }
