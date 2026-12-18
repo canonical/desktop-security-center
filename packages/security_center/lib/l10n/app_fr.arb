@@ -376,5 +376,7 @@
     "tpmActionErrorKindInsufficientDmaProtection": "Il manque à cet ordinateur une fonctionnalité de sécurité requise (protection DMA).",
     "tpmActionErrorKindNoKernelIommu": "Il manque à cet ordinateur une fonctionnalité de sécurité requise (IOMMU).",
     "tpmActionErrorKindHostSecurity": "Il y a un problème avec la configuration de sécurité de cet ordinateur.",
-    "tpmActionFixActionContactOsVendor": "Contacter le fournisseur du système d’exploitation"
+    "tpmActionFixActionContactOsVendor": "Contacter le fournisseur du système d’exploitation",
+    "tpmActionErrorKindUnsupportedPlatform": "Cet ordinateur n'est pas compatible avec le chiffrement via matériel.",
+    "tpmActionFixActionContactOem": "Contacter l'OEM"
 }
