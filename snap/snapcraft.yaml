@@ -23,6 +23,9 @@ apps:
       - removable-media
       - system-observe
       - shutdown
+      # Read-only block device details, used to detect classic LUKS encryption.
+      # Deny-auto-connection in snapd: needs a store declaration to connect.
+      - udisks2
 
 parts:
   fvm:

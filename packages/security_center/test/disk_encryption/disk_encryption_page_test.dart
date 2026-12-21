@@ -12,6 +12,7 @@ import 'package:security_center/disk_encryption/repair_dialog.dart';
 import 'package:security_center/l10n.dart';
 import 'package:security_center/services/disk_encryption_service.dart';
 import 'package:security_center/services/power_service.dart';
+import 'package:security_center/services/system_disk_encryption_service.dart';
 import 'package:snapd/snapd.dart';
 import 'package:yaru/yaru.dart';
 
@@ -1103,17 +1104,6 @@ void main() {
         storageEncryptionStatus: SnapdStorageEncryptionStatus.active,
       ),
       (
-        name: 'storage encryption status inactive',
-        authMode: AuthMode.pin,
-        enumerateKeySlots404Error: false,
-        enumerateKeySlots403Error: false,
-        enumerateKeySlotsFailure: false,
-        missingDefaultKeySlot: false,
-        invalidTpmPlatformName: false,
-        authModeMismatch: false,
-        storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
-      ),
-      (
         name: 'storage encryption status failed',
         authMode: AuthMode.pin,
         enumerateKeySlots404Error: false,
@@ -1214,8 +1204,6 @@ void main() {
             !tc.enumerateKeySlots403Error &&
             !tc.enumerateKeySlotsFailure &&
             !tc.missingDefaultKeySlot &&
-            tc.storageEncryptionStatus !=
-                SnapdStorageEncryptionStatus.inactive &&
             tc.storageEncryptionStatus != SnapdStorageEncryptionStatus.failed &&
             tc.storageEncryptionStatus !=
                 SnapdStorageEncryptionStatus.indeterminate;
@@ -1291,8 +1279,6 @@ void main() {
             );
           } else if (tc.enumerateKeySlotsFailure ||
               tc.storageEncryptionStatus ==
-                  SnapdStorageEncryptionStatus.inactive ||
-              tc.storageEncryptionStatus ==
                   SnapdStorageEncryptionStatus.failed ||
               tc.storageEncryptionStatus ==
                   SnapdStorageEncryptionStatus.indeterminate) {
@@ -1325,6 +1311,119 @@ void main() {
         }
       });
     }
+  });
+
+  group('classic disk encryption status', () {
+    testWidgets('shows encrypted system drive with LUKS details',
+        (tester) async {
+      registerMockDiskEncryptionService(
+        storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
+        systemDiskEncryptionStatus: const SystemDiskEncryptionStatus.encrypted(
+          device: '/dev/mapper/dm_crypt-0',
+          backingDevice: '/dev/nvme0n1p3',
+        ),
+      );
+      await tester.pumpAppWithProviders(
+        (_) => const DiskEncryptionPage(),
+        createContainer(),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(tester.l10n.diskEncryptionPageLuksEnabledTitle),
+        findsOneWidget,
+      );
+      expect(
+        find.text(
+          tester.l10n.diskEncryptionPageLuksEnabledBody('/dev/nvme0n1p3'),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        find.text(tester.l10n.diskEncryptionPageLuksEnabledInfoTitle),
+        findsOneWidget,
+      );
+      expect(
+        find.text(tester.l10n.diskEncryptionPageLuksEnabledInfoBody),
+        findsOneWidget,
+      );
+      expect(find.text(tester.l10n.recoveryKeyTPMEnabled), findsNothing);
+      expect(find.text(tester.l10n.diskEncryptionPageCheckKey), findsNothing);
+      expect(
+        find.text(tester.l10n.diskEncryptionPageAddPinButton),
+        findsNothing,
+      );
+    });
+
+    testWidgets('shows unencrypted system drive', (tester) async {
+      registerMockDiskEncryptionService(
+        storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
+        systemDiskEncryptionStatus:
+            const SystemDiskEncryptionStatus.notEncrypted(
+          device: '/dev/nvme0n1p2',
+        ),
+      );
+      await tester.pumpAppWithProviders(
+        (_) => const DiskEncryptionPage(),
+        createContainer(),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(tester.l10n.diskEncryptionPageNotEncryptedTitle),
+        findsOneWidget,
+      );
+      expect(
+        find.text(
+          tester.l10n.diskEncryptionPageNotEncryptedBody('/dev/nvme0n1p2'),
+        ),
+        findsOneWidget,
+      );
+      expect(find.text(tester.l10n.recoveryKeyTPMEnabled), findsNothing);
+      expect(find.text(tester.l10n.diskEncryptionPageCheckKey), findsNothing);
+    });
+
+    testWidgets('shows unknown status when detection fails', (tester) async {
+      registerMockDiskEncryptionService(
+        storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
+        systemDiskEncryptionStatus: const SystemDiskEncryptionStatus.unknown(),
+      );
+      await tester.pumpAppWithProviders(
+        (_) => const DiskEncryptionPage(),
+        createContainer(),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(tester.l10n.diskEncryptionPageUnknownTitle),
+        findsOneWidget,
+      );
+      expect(
+        find.text(tester.l10n.diskEncryptionPageUnknownBody),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('shows unknown status when service throws', (tester) async {
+      registerMockDiskEncryptionService(
+        storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
+        systemDiskEncryptionError: Exception('udisks unavailable'),
+      );
+      await tester.pumpAppWithProviders(
+        (_) => const DiskEncryptionPage(),
+        createContainer(),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(tester.l10n.diskEncryptionPageUnknownTitle),
+        findsOneWidget,
+      );
+      expect(
+        find.text(tester.l10n.diskEncryptionPageUnknownBody),
+        findsOneWidget,
+      );
+    });
   });
 
   group('add auth mode - show toggles visibility', () {
@@ -1975,6 +2074,18 @@ void main() {
             .called(tc.indeterminateCallCount + 1);
       });
     }
+  });
+
+  test('TpmAuthenticationModel reports inactive storage encryption', () async {
+    registerMockDiskEncryptionService(
+      storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
+    );
+    final container = createContainer();
+
+    await expectLater(
+      container.read(tpmAuthenticationModelProvider.future),
+      throwsA(isA<TpmStateExceptionInactive>()),
+    );
   });
 
   group('repair dialog before a restart', () {

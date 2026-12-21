@@ -8,6 +8,7 @@ import 'package:security_center/disk_encryption/recovery_key_panel.dart';
 import 'package:security_center/disk_encryption/repair_dialog.dart';
 import 'package:security_center/l10n/app_localizations.dart';
 import 'package:security_center/services/disk_encryption_service.dart';
+import 'package:security_center/services/system_disk_encryption_service.dart';
 import 'package:security_center/widgets/hyperlink.dart';
 import 'package:security_center/widgets/passphrase_widgets.dart';
 import 'package:security_center/widgets/scrollable_page.dart';
@@ -78,6 +79,7 @@ class EncryptionPageBody extends ConsumerWidget {
             subtitle: _buildSnapdErrorSubtitle(context, snapdError, l10n),
             yaruInfoType: YaruInfoType.warning,
           ),
+        TpmStateExceptionInactive() => const _SystemDiskEncryptionBody(),
         final TpmStateException tpmError => YaruInfoBox(
             title: Text(tpmError.localizedHeader(l10n)),
             subtitle: Text(tpmError.localizedBody(l10n)),
@@ -116,6 +118,69 @@ class EncryptionPageBody extends ConsumerWidget {
       );
     }
     return Text(error.localizedBody(l10n));
+  }
+}
+
+class _SystemDiskEncryptionBody extends ConsumerWidget {
+  const _SystemDiskEncryptionBody();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final status = ref.watch(systemDiskEncryptionStatusProvider);
+
+    return status.when(
+      data: (status) => Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          switch (status) {
+            SystemDiskEncryptionEncrypted(:final backingDevice) => Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  YaruTileList(
+                    children: [
+                      YaruListTile(
+                        leading: const Icon(YaruIcons.lock, size: 24),
+                        titleText: l10n.diskEncryptionPageLuksEnabledTitle,
+                        subtitleText: l10n.diskEncryptionPageLuksEnabledBody(
+                          backingDevice,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 32),
+                  YaruInfoBox(
+                    title: Text(l10n.diskEncryptionPageLuksEnabledInfoTitle),
+                    subtitle: Text(l10n.diskEncryptionPageLuksEnabledInfoBody),
+                    yaruInfoType: YaruInfoType.information,
+                  ),
+                ],
+              ),
+            SystemDiskEncryptionNotEncrypted(:final device) => YaruInfoBox(
+                title: Text(l10n.diskEncryptionPageNotEncryptedTitle),
+                subtitle: Text(l10n.diskEncryptionPageNotEncryptedBody(device)),
+                yaruInfoType: YaruInfoType.warning,
+              ),
+            SystemDiskEncryptionUnknown() => YaruInfoBox(
+                title: Text(l10n.diskEncryptionPageUnknownTitle),
+                subtitle: Text(l10n.diskEncryptionPageUnknownBody),
+                yaruInfoType: YaruInfoType.warning,
+              ),
+          },
+          const SizedBox(height: 32),
+          Hyperlink(
+            text: l10n.diskEncryptionPageLearnMore,
+            url: diskEncryptionDocumentationUrl,
+          ),
+        ],
+      ),
+      error: (e, stack) => YaruInfoBox(
+        title: Text(l10n.diskEncryptionPageUnknownTitle),
+        subtitle: Text(l10n.diskEncryptionPageUnknownBody),
+        yaruInfoType: YaruInfoType.warning,
+      ),
+      loading: () => const YaruLinearProgressIndicator(),
+    );
   }
 }
 

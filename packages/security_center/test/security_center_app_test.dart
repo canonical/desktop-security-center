@@ -93,7 +93,7 @@ void main() {
         storageEncryptionStatus: SnapdStorageEncryptionStatus.active,
       ),
       (
-        name: 'disk encryption hidden - inactive',
+        name: 'disk encryption shown - inactive',
         storageEncryptionStatus: SnapdStorageEncryptionStatus.inactive,
       ),
       (
@@ -124,16 +124,10 @@ void main() {
           unawaited(navigator.currentState!.pushNamed(route.route));
           await tester.pumpAndSettle();
 
-          // Assert availableRoutes is built correctly based on storage encryption status
+          // Disk encryption is always available, regardless of the snapd
+          // storage encryption status.
           expect(Routes.availableRoutes, contains(Routes.appPermissions));
-          final shouldShowDiskEncryption = tc.storageEncryptionStatus !=
-              SnapdStorageEncryptionStatus.inactive;
-          expect(
-            Routes.availableRoutes,
-            shouldShowDiskEncryption
-                ? contains(Routes.diskEncryption)
-                : isNot(contains(Routes.diskEncryption)),
-          );
+          expect(Routes.availableRoutes, contains(Routes.diskEncryption));
 
           // Assert we only build routes of supported features
           expect(
@@ -148,7 +142,7 @@ void main() {
               of: find.byType(YaruMasterTile),
               matching: find.text(Routes.diskEncryption.title(tester.l10n)),
             ),
-            shouldShowDiskEncryption ? findsOneWidget : findsNothing,
+            findsOneWidget,
           );
         });
       }

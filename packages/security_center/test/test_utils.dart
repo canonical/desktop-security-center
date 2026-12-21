@@ -17,6 +17,7 @@ import 'package:security_center/services/disk_encryption_service.dart';
 import 'package:security_center/services/feature_service.dart';
 import 'package:security_center/services/power_service.dart';
 import 'package:security_center/services/snapd_service.dart';
+import 'package:security_center/services/system_disk_encryption_service.dart';
 import 'package:snapd/snapd.dart';
 import 'package:ubuntu_service/ubuntu_service.dart';
 
@@ -157,6 +158,11 @@ MockDiskEncryptionService registerMockDiskEncryptionService({
   bool authModeMismatch = false,
   SnapdStorageEncryptionStatus storageEncryptionStatus =
       SnapdStorageEncryptionStatus.active,
+  SystemDiskEncryptionStatus systemDiskEncryptionStatus =
+      const SystemDiskEncryptionStatus.notEncrypted(
+    device: '/dev/nvme0n1p3',
+  ),
+  Object? systemDiskEncryptionError,
   List<SnapdStorageEncryptionStatus>? storageEncryptionStatusSequence,
   List<SnapdRecommendedRemedialAction> recommendations = const [],
   int indeterminateCallCount = 0,
@@ -459,7 +465,30 @@ MockDiskEncryptionService registerMockDiskEncryptionService({
   );
   registerMockService<DiskEncryptionService>(service);
   addTearDown(unregisterService<DiskEncryptionService>);
+
+  registerMockService<SystemDiskEncryptionService>(
+    _TestSystemDiskEncryptionService(
+      systemDiskEncryptionStatus,
+      systemDiskEncryptionError,
+    ),
+  );
+  addTearDown(unregisterService<SystemDiskEncryptionService>);
   return service;
+}
+
+class _TestSystemDiskEncryptionService implements SystemDiskEncryptionService {
+  _TestSystemDiskEncryptionService(this._status, this._error);
+
+  final SystemDiskEncryptionStatus _status;
+  final Object? _error;
+
+  @override
+  Future<SystemDiskEncryptionStatus> getStatus() async {
+    if (_error != null) {
+      throw _error;
+    }
+    return _status;
+  }
 }
 
 @GenerateMocks([SnapdService])
