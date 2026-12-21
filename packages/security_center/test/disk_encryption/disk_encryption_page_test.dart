@@ -1350,7 +1350,9 @@ void main() {
       expect(find.text(tester.l10n.recoveryKeyTPMEnabled), findsNothing);
       expect(find.text(tester.l10n.diskEncryptionPageCheckKey), findsNothing);
       expect(
-          find.text(tester.l10n.diskEncryptionPageAddPinButton), findsNothing);
+        find.text(tester.l10n.diskEncryptionPageAddPinButton),
+        findsNothing,
+      );
     });
 
     testWidgets('shows unencrypted system drive', (tester) async {
