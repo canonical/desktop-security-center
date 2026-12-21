@@ -96,6 +96,34 @@
     },
     "diskEncryptionPageTitle": "Disk encryption",
     "@diskEncryptionPageTitle": {},
+    "diskEncryptionPageLuksEnabledTitle": "Disk encryption is enabled",
+    "@diskEncryptionPageLuksEnabledTitle": {},
+    "diskEncryptionPageLuksEnabledBody": "Your system drive ({device}) is encrypted with LUKS.",
+    "@diskEncryptionPageLuksEnabledBody": {
+        "placeholders": {
+            "device": {
+                "type": "String"
+            }
+        }
+    },
+    "diskEncryptionPageLuksEnabledInfoTitle": "Hardware-backed encryption is not available",
+    "@diskEncryptionPageLuksEnabledInfoTitle": {},
+    "diskEncryptionPageLuksEnabledInfoBody": "PIN, passphrase and recovery key options in Security Center require TPM-backed encryption.",
+    "@diskEncryptionPageLuksEnabledInfoBody": {},
+    "diskEncryptionPageNotEncryptedTitle": "Disk encryption is not enabled",
+    "@diskEncryptionPageNotEncryptedTitle": {},
+    "diskEncryptionPageNotEncryptedBody": "Your system drive ({device}) is not encrypted.",
+    "@diskEncryptionPageNotEncryptedBody": {
+        "placeholders": {
+            "device": {
+                "type": "String"
+            }
+        }
+    },
+    "diskEncryptionPageUnknownTitle": "Disk encryption status not available",
+    "@diskEncryptionPageUnknownTitle": {},
+    "diskEncryptionPageUnknownBody": "Security Center could not determine whether your system drive is encrypted.",
+    "@diskEncryptionPageUnknownBody": {},
     "diskEncryptionPageRecoveryKey": "Recovery key",
     "@diskEncryptionPageRecoveryKey": {},
     "diskEncryptionPageStoreYourKey": "The recovery key lets you regain access to your data if the disk fails to unlock during startup. Save it somewhere safe.",

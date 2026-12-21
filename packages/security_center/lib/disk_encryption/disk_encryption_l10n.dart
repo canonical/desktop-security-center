@@ -55,13 +55,15 @@ extension TpmFdeOperationExceptionMessage on TpmFdeOperationException {
 
 extension TpmStateExceptionL10n on TpmStateException {
   String localizedHeader(AppLocalizations l10n) => switch (this) {
-        TpmStateExceptionFailed() =>
+        TpmStateExceptionFailed() ||
+        TpmStateExceptionInactive() =>
           l10n.diskEncryptionPageErrorFailedToRetrieveStatusHeader,
         TpmStateExceptionUnsupportedState() =>
           l10n.diskEncryptionPageErrorFailedToRetrieveStatusHeader,
       };
   String localizedBody(AppLocalizations l10n) => switch (this) {
-        TpmStateExceptionFailed() =>
+        TpmStateExceptionFailed() ||
+        TpmStateExceptionInactive() =>
           l10n.diskEncryptionPageErrorFailedToRetrieveStatusBody,
         TpmStateExceptionUnsupportedState() =>
           l10n.diskEncryptionPageErrorUnsupportedStateBody,

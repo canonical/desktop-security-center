@@ -9,6 +9,7 @@ import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:security_center/services/disk_encryption_service.dart';
 import 'package:security_center/services/feature_service.dart';
 import 'package:security_center/services/power_service.dart';
+import 'package:security_center/services/system_disk_encryption_service.dart';
 import 'package:security_center/widgets/file_picker_dialog.dart';
 import 'package:snapd/snapd.dart';
 import 'package:ubuntu_logger/ubuntu_logger.dart';
@@ -227,7 +228,13 @@ sealed class TpmStateException with _$TpmStateException implements Exception {
   factory TpmStateException.failed() = TpmStateExceptionFailed;
   factory TpmStateException.unsupportedState() =
       TpmStateExceptionUnsupportedState;
+  factory TpmStateException.inactive() = TpmStateExceptionInactive;
 }
+
+final systemDiskEncryptionStatusProvider =
+    FutureProvider<SystemDiskEncryptionStatus>((ref) async {
+  return getService<SystemDiskEncryptionService>().getStatus();
+});
 
 /// Dialog state for managing the flow to update an existing pin or passphrase.
 @freezed
@@ -548,10 +555,10 @@ class TpmAuthenticationModel extends _$TpmAuthenticationModel {
 
       switch (storageStatus.status) {
         case SnapdStorageEncryptionStatus.inactive:
-          _log.error(
+          _log.info(
             'Storage encryption is not active: ${storageStatus.status}',
           );
-          throw TpmStateExceptionFailed();
+          throw TpmStateExceptionInactive();
         case SnapdStorageEncryptionStatus.failed:
           _log.error(
             'Storage encryption state returned failure: ${storageStatus.status}',
