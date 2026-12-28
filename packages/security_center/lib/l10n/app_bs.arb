@@ -8,7 +8,7 @@
     "snapPermissionWriteLabel": "Piši",
     "snapPermissionExecuteLabel": "Izvrši",
     "snapPermissionAccessLabel": "Pristup",
-    "snapPermissionsEnableTitle": "Zahtijevaj aplikacije da traže sistemske dozvole",
+    "snapPermissionsEnableTitle": "Zahtijevajte od aplikacija u izoliranom okruženju da traže dozvole",
     "snapPermissionsEnableWarning": "Ovo je eksperimentalna funkcija za kontrolu pristupa resursima vašeg sistema.",
     "snapPermissionsEnablingLabel": "Omogućavam, ovo može potrajati nekoliko sekundi...",
     "snapPermissionsDisablingLabel": "Onemogućujem, ovo može potrajati nekoliko sekundi...",
@@ -128,5 +128,16 @@
     "recoveryKeyExceptionFilePermissionTitle": "Nije uspjelo spremanje ključa za oporavak u datoteku",
     "recoveryKeyExceptionFilePermissionBody": "Nemate dozvolu za pisanje na tu lokaciju datoteke.",
     "recoveryKeyExceptionFileSystemBody": "Nemate dozvolu za pisanje u tu mapu. Pokušajte s drugom lokacijom ili koristite drugu metodu.",
-    "recoveryKeyExceptionDisallowedPathBody": "Pokušajte s drugom lokacijom, kao što je prenosivi disk, ili koristite drugu metodu."
+    "recoveryKeyExceptionDisallowedPathBody": "Pokušajte s drugom lokacijom, kao što je prenosivi disk, ili koristite drugu metodu.",
+    "permissionRulePopupMenuSemanticLabel": "Dozvole ažuriranja",
+    "snapdRuleCategoryTemporarilyAllowed": "Privremeno dozvoli",
+    "snapdRuleCategoryTemporarilyDenied": "Privremeno odbij",
+    "snapdRuleCategoryAskAlways": "Uvijek pitaj",
+    "diskEncryptionPageRepairHeader": "Enkripcija diska zahtijeva popravak",
+    "diskEncryptionPageRepairBody": "Automatska popravka nije uspjela tokom dešifriranja. Popravite disk sada kako biste pokrenuli računar bez ključa za oporavak.",
+    "diskEncryptionPageRepairButton": "Pokreni popravku...",
+    "diskEncryptionPageRepairing": "Popravljam...",
+    "diskEncryptionPageRepairDialogHeader": "Popravi enkripciju",
+    "diskEncryptionPageRepairDialogErrorHeader": "Enkripcija podržana hardverom nije se mogla popraviti",
+    "diskEncryptionPageRepairDialogNotNeeded": "Šifriranje diska više ne zahtijeva popravak."
 }
